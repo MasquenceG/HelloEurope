@@ -29,5 +29,5 @@ Périmètre : langues de l'espace Schengen. Modes de jeu : Apprendre, QCM, Écri
 
 ## Branches et déploiement
 
-- `main` : production. Un push qui modifie les sources de l'app (`src/`, `data/words/`, `public/`, `index.html`, `package*.json`, `vite.config.ts`, `tsconfig.json`) déclenche `.github/workflows/deploy.yml` (typecheck, tests, build, déploiement). Docs, outils et tests e2e ne déploient pas.
-- `develop` : intégration, sans déploiement. Livraison : fusionner `develop` dans `main`.
+- `main` : production, seule branche longue. On n'y committe jamais directement : on travaille sur une branche issue de `main`, réduite à un seul commit (squash), puis fusionnée dans `main` en local (sans PR).
+- Un push sur `main` qui modifie les sources de l'app (`src/`, `data/words/`, `public/`, `index.html`, `package*.json`, `vite.config.ts`, `tsconfig.json`) déclenche `.github/workflows/deploy.yml` (typecheck, tests, build, déploiement Azure Static Web Apps). Docs, outils et tests e2e ne déploient pas.

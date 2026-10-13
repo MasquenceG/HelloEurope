@@ -21,5 +21,7 @@ Pièges : Preact 11 n'ajoute plus « px » aux nombres dans `style` (écrire `"1
 
 ## Conventions
 
-- Branches : `main` = production (déployée sur Azure Static Web Apps par GitHub Actions quand les sources changent : `src/`, `data/words/`, `public/`, `index.html`, config de build) ; `develop` = intégration, sans déploiement. On travaille sur `develop` (ou des branches de fonctionnalité issues de `develop`), puis on fusionne `develop` dans `main` pour livrer.
-- Pas de PR sans demande explicite.
+- Une seule branche longue : `main` (production). Elle est déployée sur Azure Static Web Apps par GitHub Actions quand les sources changent (`src/`, `data/words/`, `public/`, `index.html`, config de build). Pas de branche `develop`.
+- Toujours partir de `main` à jour (`git fetch` puis branche issue de `origin/main`). Ne jamais committer directement sur `main`.
+- Une branche = un seul commit : regrouper (squash) les commits avant de livrer.
+- Livraison : fusion directe en git dans `main` (squash merge, sans PR), puis `git push origin main`. Pas de PR sauf demande explicite.

@@ -25,4 +25,9 @@ Périmètre : langues de l'espace Schengen. Modes de jeu : Apprendre, QCM, Écri
 - [ ] Audio hors-ligne (enregistrements ou synthèse vocale du navigateur ?)
 - [x] Service worker + manifest PWA
 - [ ] Tester sur de vrais téléphones (Android hors-ligne, iOS) : voix, installation
-- [ ] Hébergement Azure via GitHub Actions
+- [x] Hébergement Azure Static Web Apps via GitHub Actions (déploiement depuis `main`)
+
+## Branches et déploiement
+
+- `main` : production. Un push qui modifie les sources de l'app (`src/`, `data/words/`, `public/`, `index.html`, `package*.json`, `vite.config.ts`, `tsconfig.json`) déclenche `.github/workflows/deploy.yml` (typecheck, tests, build, déploiement). Docs, outils et tests e2e ne déploient pas.
+- `develop` : intégration, sans déploiement. Livraison : fusionner `develop` dans `main`.

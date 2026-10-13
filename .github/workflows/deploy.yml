@@ -1,12 +1,12 @@
 name: Deploy to Azure Static Web Apps
 
+# Déploiement en production : uniquement depuis `main` (develop = intégration, sans déploiement).
 # Se déclenche uniquement quand un fichier qui change le build de l'app est modifié.
 # Les changements de docs/, tools/, tests-e2e/, README, etc. ne déploient pas.
 on:
   push:
     branches:
       - main
-      - claude/hello-europe-ui-ux-design-rjljdm
     paths:
       - 'src/**'
       - 'data/words/**'     # les mots sont embarqués dans le bundle

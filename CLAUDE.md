@@ -21,5 +21,5 @@ Pièges : Preact 11 n'ajoute plus « px » aux nombres dans `style` (écrire `"1
 
 ## Conventions
 
-- Branche de travail : `claude/hello-europe-ui-ux-design-rjljdm`.
+- Branches : `main` = production (déployée sur Azure Static Web Apps par GitHub Actions quand les sources changent : `src/`, `data/words/`, `public/`, `index.html`, config de build) ; `develop` = intégration, sans déploiement. On travaille sur `develop` (ou des branches de fonctionnalité issues de `develop`), puis on fusionne `develop` dans `main` pour livrer.
 - Pas de PR sans demande explicite.

@@ -8,6 +8,8 @@ App fonctionnelle (Vite + Preact 11 + TypeScript strict, PWA hors-ligne). Comman
 
 Structure : `src/core` (Leitner, store IndexedDB, réponses, sessions), `src/data` (pays, mots), `src/map` (carte SVG générée par `tools/build_map.mjs`), `src/audio` (voix locale + clips), `src/pwa`, `src/app` (router, hooks), `src/screens` (Home, Countries, About, game/*), `src/ui` (composants partagés). Données : `data/words/*.json` (voir `data/README.md`, pipeline dans `tools/`).
 
+Mise à jour PWA : la page À propos a un bouton « Forcer la mise à jour » (`forceUpdate()` dans `src/pwa/register.ts` : désinscrit le service worker, vide les caches, recharge ; refusé hors connexion ; la progression IndexedDB est conservée). QCM : deux questions, `country` (mot affiché → réponses = pays) et `word` (pays affiché → réponses = mots).
+
 Pièges : Preact 11 n'ajoute plus « px » aux nombres dans `style` (écrire `"16px"`). Le mode Écrire est vide tant que `reads` (« se lit ») n'est pas rédigé.
 
 ## Règles produit

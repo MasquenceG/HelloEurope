@@ -11,9 +11,9 @@ PWA mobile (dark mode first) pour apprendre **Bonjour**, **Merci**, **S'il vous 
 
 ## État
 
-Phase actuelle : application jouable (accueil, 4 modes, pays à réviser, À propos, hors-ligne). Reste le contenu (« se lit », relecture) et les tests sur téléphone. Plan : [`docs/PLAN.md`](docs/PLAN.md).
+Phase actuelle : application jouable (accueil, 4 modes, pays à réviser, À propos avec sauvegarde de la progression et bouton « Forcer la mise à jour », hors-ligne). Reste le contenu (« se lit », relecture) et les tests sur téléphone. Plan : [`docs/PLAN.md`](docs/PLAN.md).
 
-Périmètre : langues de l'espace Schengen. Modes de jeu : Apprendre, QCM, Écrire (facile/difficile), Trouve le pays. 100 % local, sans serveur.
+Périmètre : langues de l'espace Schengen. Modes de jeu : Apprendre, QCM (mot → pays, ou pays → mot), Écrire (facile/difficile), Trouve le pays. 100 % local, sans serveur.
 
 ## TODO
 

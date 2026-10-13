@@ -1,0 +1,266 @@
+{
+ "id": "merci",
+ "fr": "Merci",
+ "entries": [
+  {
+   "country": "DE",
+   "lang": "de",
+   "native": "danke",
+   "term": "danke",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "https://en.wiktionary.org/wiki/thank_you"
+  },
+  {
+   "country": "BG",
+   "lang": "bg",
+   "native": "благодаря",
+   "term": "blagodarja",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "https://en.wiktionary.org/wiki/thank_you"
+  },
+  {
+   "country": "HR",
+   "lang": "hr",
+   "native": "hvala",
+   "term": "hvala",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "https://en.wiktionary.org/wiki/thank_you"
+  },
+  {
+   "country": "DK",
+   "lang": "da",
+   "native": "tak",
+   "term": "tak",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "https://en.wiktionary.org/wiki/thank_you"
+  },
+  {
+   "country": "ES",
+   "lang": "es",
+   "native": "gracias",
+   "term": "gracias",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "https://en.wiktionary.org/wiki/thank_you"
+  },
+  {
+   "country": "EE",
+   "lang": "et",
+   "native": "aitäh",
+   "term": "aitäh",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "https://en.wiktionary.org/wiki/thank_you"
+  },
+  {
+   "country": "FI",
+   "lang": "fi",
+   "native": "kiitos",
+   "term": "kiitos",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "https://en.wiktionary.org/wiki/thank_you"
+  },
+  {
+   "country": "FR",
+   "lang": "fr",
+   "native": "merci",
+   "term": "merci",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "https://en.wiktionary.org/wiki/thank_you"
+  },
+  {
+   "country": "GR",
+   "lang": "el",
+   "native": "ευχαριστώ",
+   "term": "efcharistó",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "https://en.wiktionary.org/wiki/thank_you"
+  },
+  {
+   "country": "HU",
+   "lang": "hu",
+   "native": "köszönöm",
+   "term": "köszönöm",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "https://en.wiktionary.org/wiki/thank_you"
+  },
+  {
+   "country": "IS",
+   "lang": "is",
+   "native": "takk",
+   "term": "takk",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "https://en.wiktionary.org/wiki/thank_you"
+  },
+  {
+   "country": "IT",
+   "lang": "it",
+   "native": "grazie",
+   "term": "grazie",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "https://en.wiktionary.org/wiki/thank_you"
+  },
+  {
+   "country": "LV",
+   "lang": "lv",
+   "native": "paldies",
+   "term": "paldies",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "https://en.wiktionary.org/wiki/thank_you"
+  },
+  {
+   "country": "LT",
+   "lang": "lt",
+   "native": "ačiū",
+   "term": "ačiū",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "https://en.wiktionary.org/wiki/thank_you"
+  },
+  {
+   "country": "LU",
+   "lang": "lb",
+   "native": "merci",
+   "term": "merci",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "https://en.wiktionary.org/wiki/thank_you"
+  },
+  {
+   "country": "MT",
+   "lang": "mt",
+   "native": "grazzi",
+   "term": "grazzi",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "https://en.wiktionary.org/wiki/thank_you"
+  },
+  {
+   "country": "NO",
+   "lang": "nb",
+   "native": "takk",
+   "term": "takk",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "https://en.wiktionary.org/wiki/thank_you"
+  },
+  {
+   "country": "NL",
+   "lang": "nl",
+   "native": "dank je",
+   "term": "dank je",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "https://en.wiktionary.org/wiki/thank_you"
+  },
+  {
+   "country": "PL",
+   "lang": "pl",
+   "native": "dziękuję",
+   "term": "dziękuję",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "https://en.wiktionary.org/wiki/thank_you"
+  },
+  {
+   "country": "PT",
+   "lang": "pt",
+   "native": "obrigado",
+   "term": "obrigado",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "https://en.wiktionary.org/wiki/thank_you"
+  },
+  {
+   "country": "RO",
+   "lang": "ro",
+   "native": "mulțumesc",
+   "term": "mulțumesc",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "https://en.wiktionary.org/wiki/thank_you"
+  },
+  {
+   "country": "SK",
+   "lang": "sk",
+   "native": "ďakujem",
+   "term": "ďakujem",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "https://en.wiktionary.org/wiki/thank_you"
+  },
+  {
+   "country": "SI",
+   "lang": "sl",
+   "native": "hvála",
+   "term": "hvála",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "https://en.wiktionary.org/wiki/thank_you"
+  },
+  {
+   "country": "SE",
+   "lang": "sv",
+   "native": "tack",
+   "term": "tack",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "https://en.wiktionary.org/wiki/thank_you"
+  },
+  {
+   "country": "CZ",
+   "lang": "cs",
+   "native": "děkuji",
+   "term": "děkuji",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "https://en.wiktionary.org/wiki/thank_you"
+  },
+  {
+   "country": "CH",
+   "lang": "rm",
+   "native": "engraziel fetg",
+   "term": "engraziel fetg",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "https://en.wiktionary.org/wiki/thank_you"
+  }
+ ]
+}

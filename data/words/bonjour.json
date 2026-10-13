@@ -1,0 +1,266 @@
+{
+ "id": "bonjour",
+ "fr": "Bonjour",
+ "entries": [
+  {
+   "country": "DE",
+   "lang": "de",
+   "native": "guten Tag",
+   "term": "guten Tag",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "https://en.wiktionary.org/wiki/good_day"
+  },
+  {
+   "country": "BG",
+   "lang": "bg",
+   "native": "добър ден",
+   "term": "dobăr den",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "https://en.wiktionary.org/wiki/good_day"
+  },
+  {
+   "country": "HR",
+   "lang": "hr",
+   "native": "dobar dan",
+   "term": "dobar dan",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "https://en.wiktionary.org/wiki/good_day"
+  },
+  {
+   "country": "DK",
+   "lang": "da",
+   "native": "goddag",
+   "term": "goddag",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "https://en.wiktionary.org/wiki/good_day"
+  },
+  {
+   "country": "ES",
+   "lang": "es",
+   "native": "buenos días",
+   "term": "buenos días",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "https://en.wiktionary.org/wiki/good_day"
+  },
+  {
+   "country": "EE",
+   "lang": "et",
+   "native": "tere päevast",
+   "term": "tere päevast",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "https://en.wiktionary.org/wiki/good_day"
+  },
+  {
+   "country": "FI",
+   "lang": "fi",
+   "native": "hyvää päivää",
+   "term": "hyvää päivää",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "https://en.wiktionary.org/wiki/good_day"
+  },
+  {
+   "country": "FR",
+   "lang": "fr",
+   "native": "bonjour",
+   "term": "bonjour",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "https://en.wiktionary.org/wiki/good_day"
+  },
+  {
+   "country": "GR",
+   "lang": "el",
+   "native": "καλημέρα",
+   "term": "kaliméra",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "https://en.wiktionary.org/wiki/good_day"
+  },
+  {
+   "country": "HU",
+   "lang": "hu",
+   "native": "jó napot",
+   "term": "jó napot",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "https://en.wiktionary.org/wiki/good_day"
+  },
+  {
+   "country": "IS",
+   "lang": "is",
+   "native": "góðan dag",
+   "term": "góðan dag",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "https://en.wiktionary.org/wiki/good_day"
+  },
+  {
+   "country": "IT",
+   "lang": "it",
+   "native": "buon giorno",
+   "term": "buon giorno",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "https://en.wiktionary.org/wiki/good_day"
+  },
+  {
+   "country": "LV",
+   "lang": "lv",
+   "native": "labdien",
+   "term": "labdien",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "https://en.wiktionary.org/wiki/good_day"
+  },
+  {
+   "country": "LT",
+   "lang": "lt",
+   "native": "labà dienà",
+   "term": "labà dienà",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "https://en.wiktionary.org/wiki/good_day"
+  },
+  {
+   "country": "LU",
+   "lang": "lb",
+   "native": "gudden Dag",
+   "term": "gudden Dag",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "https://en.wiktionary.org/wiki/good_day"
+  },
+  {
+   "country": "MT",
+   "lang": "mt",
+   "native": "il-ġurnata t-tajba",
+   "term": "il-ġurnata t-tajba",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "https://en.wiktionary.org/wiki/good_day"
+  },
+  {
+   "country": "NO",
+   "lang": "nb",
+   "native": "god dag",
+   "term": "god dag",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "https://en.wiktionary.org/wiki/good_day"
+  },
+  {
+   "country": "NL",
+   "lang": "nl",
+   "native": "goedendag",
+   "term": "goedendag",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "https://en.wiktionary.org/wiki/good_day"
+  },
+  {
+   "country": "PL",
+   "lang": "pl",
+   "native": "dzień dobry",
+   "term": "dzień dobry",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "https://en.wiktionary.org/wiki/good_day"
+  },
+  {
+   "country": "PT",
+   "lang": "pt",
+   "native": "bom dia",
+   "term": "bom dia",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "https://en.wiktionary.org/wiki/good_day"
+  },
+  {
+   "country": "RO",
+   "lang": "ro",
+   "native": "bună ziua",
+   "term": "bună ziua",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "https://en.wiktionary.org/wiki/good_day"
+  },
+  {
+   "country": "SK",
+   "lang": "sk",
+   "native": "dobrý deň",
+   "term": "dobrý deň",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "https://en.wiktionary.org/wiki/good_day"
+  },
+  {
+   "country": "SI",
+   "lang": "sl",
+   "native": "dóber dán",
+   "term": "dóber dán",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "https://en.wiktionary.org/wiki/good_day"
+  },
+  {
+   "country": "SE",
+   "lang": "sv",
+   "native": "god dag",
+   "term": "god dag",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "https://en.wiktionary.org/wiki/good_day"
+  },
+  {
+   "country": "CZ",
+   "lang": "cs",
+   "native": "dobrý den",
+   "term": "dobrý den",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "https://en.wiktionary.org/wiki/good_day"
+  },
+  {
+   "country": "CH",
+   "lang": "rm",
+   "native": "bun di",
+   "term": "bun di",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "https://en.wiktionary.org/wiki/good_morning"
+  }
+ ]
+}

@@ -1,0 +1,3404 @@
+{
+ "bonjour": [
+  {
+   "page": "good day",
+   "source": "https://en.wiktionary.org/wiki/good_day",
+   "candidates": {
+    "BG": [
+     {
+      "sense": "greeting between sunrise and sunset",
+      "code": "bg",
+      "term": "добъ́р ден",
+      "tr": null,
+      "has_entry": false
+     }
+    ],
+    "CZ": [
+     {
+      "sense": "greeting between sunrise and sunset",
+      "code": "cs",
+      "term": "dobrý den",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "DK": [
+     {
+      "sense": "greeting between sunrise and sunset",
+      "code": "da",
+      "term": "goddag",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "NL": [
+     {
+      "sense": "greeting between sunrise and sunset",
+      "code": "nl",
+      "term": "goedendag",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting between sunrise and sunset",
+      "code": "nl",
+      "term": "goeiedag",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "EE": [
+     {
+      "sense": "greeting between sunrise and sunset",
+      "code": "et",
+      "term": "tere päevast",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "FI": [
+     {
+      "sense": "greeting between sunrise and sunset",
+      "code": "fi",
+      "term": "hyvää päivää",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting between sunrise and sunset",
+      "code": "fi",
+      "term": "päivää",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "FR": [
+     {
+      "sense": "greeting between sunrise and sunset",
+      "code": "fr",
+      "term": "bonjour",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "DE": [
+     {
+      "sense": "greeting between sunrise and sunset",
+      "code": "de",
+      "term": "guten Tag",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting between sunrise and sunset",
+      "code": "de",
+      "term": "Tach",
+      "tr": null,
+      "has_entry": false
+     }
+    ],
+    "GR": [
+     {
+      "sense": "greeting between sunrise and sunset",
+      "code": "el",
+      "term": "καλημέρα",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "HU": [
+     {
+      "sense": "greeting between sunrise and sunset",
+      "code": "hu",
+      "term": "jó napot",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting between sunrise and sunset",
+      "code": "hu",
+      "term": "jó napot kívánok",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "IS": [
+     {
+      "sense": "greeting between sunrise and sunset",
+      "code": "is",
+      "term": "góðan dag",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "IT": [
+     {
+      "sense": "greeting between sunrise and sunset",
+      "code": "it",
+      "term": "buon giorno",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "greeting between sunrise and sunset",
+      "code": "it",
+      "term": "buongiorno",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "LV": [
+     {
+      "sense": "greeting between sunrise and sunset",
+      "code": "lv",
+      "term": "labdien",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting between sunrise and sunset",
+      "code": "lv",
+      "term": "laba diena",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "LT": [
+     {
+      "sense": "greeting between sunrise and sunset",
+      "code": "lt",
+      "term": "labà dienà",
+      "tr": null,
+      "has_entry": false
+     }
+    ],
+    "LU": [
+     {
+      "sense": "greeting between sunrise and sunset",
+      "code": "lb",
+      "term": "gudden Dag",
+      "tr": null,
+      "has_entry": false
+     }
+    ],
+    "MT": [
+     {
+      "sense": "greeting between sunrise and sunset",
+      "code": "mt",
+      "term": "il-ġurnata t-tajba",
+      "tr": null,
+      "has_entry": false
+     }
+    ],
+    "NO": [
+     {
+      "sense": "greeting between sunrise and sunset",
+      "code": "no",
+      "term": "god dag",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "PL": [
+     {
+      "sense": "greeting between sunrise and sunset",
+      "code": "pl",
+      "term": "dzień dobry",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "PT": [
+     {
+      "sense": "greeting between sunrise and sunset",
+      "code": "pt",
+      "term": "bom dia",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "RO": [
+     {
+      "sense": "greeting between sunrise and sunset",
+      "code": "ro",
+      "term": "bună ziua",
+      "tr": null,
+      "has_entry": false
+     }
+    ],
+    "HR": [
+     {
+      "sense": "greeting between sunrise and sunset",
+      "code": "sh",
+      "term": "до̏бар да̑н",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "greeting between sunrise and sunset",
+      "code": "sh",
+      "term": "dȍbar dȃn",
+      "tr": null,
+      "has_entry": false
+     }
+    ],
+    "SK": [
+     {
+      "sense": "greeting between sunrise and sunset",
+      "code": "sk",
+      "term": "dobrý deň",
+      "tr": null,
+      "has_entry": false
+     }
+    ],
+    "SI": [
+     {
+      "sense": "greeting between sunrise and sunset",
+      "code": "sl",
+      "term": "dóber dán",
+      "tr": null,
+      "has_entry": false
+     }
+    ],
+    "ES": [
+     {
+      "sense": "greeting between sunrise and sunset",
+      "code": "es",
+      "term": "buenos días",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting between sunrise and sunset",
+      "code": "es",
+      "term": "buenas",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "SE": [
+     {
+      "sense": "greeting between sunrise and sunset",
+      "code": "sv",
+      "term": "god dag",
+      "tr": null,
+      "has_entry": true
+     }
+    ]
+   }
+  },
+  {
+   "page": "good morning",
+   "source": "https://en.wiktionary.org/wiki/good_morning",
+   "candidates": {
+    "BG": [
+     {
+      "sense": "when seeing someone for the first time in the morning",
+      "code": "bg",
+      "term": "добро́ у́тро",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "CZ": [
+     {
+      "sense": "when seeing someone for the first time in the morning",
+      "code": "cs",
+      "term": "dobré ráno",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "DK": [
+     {
+      "sense": "when seeing someone for the first time in the morning",
+      "code": "da",
+      "term": "godmorgen",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "NL": [
+     {
+      "sense": "when seeing someone for the first time in the morning",
+      "code": "nl",
+      "term": "goedemorgen",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "when seeing someone for the first time in the morning",
+      "code": "nl",
+      "term": "goeiemorgen",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "EE": [
+     {
+      "sense": "when seeing someone for the first time in the morning",
+      "code": "et",
+      "term": "tere hommikust",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "FI": [
+     {
+      "sense": "when seeing someone for the first time in the morning",
+      "code": "fi",
+      "term": "hyvää huomenta",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "when seeing someone for the first time in the morning",
+      "code": "fi",
+      "term": "huomenta",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "FR": [
+     {
+      "sense": "when seeing someone for the first time in the morning",
+      "code": "fr",
+      "term": "bonjour",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "when seeing someone for the first time in the morning",
+      "code": "fr",
+      "term": "bon matin",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "DE": [
+     {
+      "sense": "when seeing someone for the first time in the morning",
+      "code": "de",
+      "term": "guten Morgen",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "GR": [
+     {
+      "sense": "when seeing someone for the first time in the morning",
+      "code": "el",
+      "term": "καλημέρα",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "HU": [
+     {
+      "sense": "when seeing someone for the first time in the morning",
+      "code": "hu",
+      "term": "jó reggelt",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "when seeing someone for the first time in the morning",
+      "code": "hu",
+      "term": "jó reggelt kívánok",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "IS": [
+     {
+      "sense": "when seeing someone for the first time in the morning",
+      "code": "is",
+      "term": "góðan daginn",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "when seeing someone for the first time in the morning",
+      "code": "is",
+      "term": "daginn",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "when seeing someone for the first time in the morning",
+      "code": "is",
+      "term": "góðan dag",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "IT": [
+     {
+      "sense": "when seeing someone for the first time in the morning",
+      "code": "it",
+      "term": "buon giorno",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "when seeing someone for the first time in the morning",
+      "code": "it",
+      "term": "buongiorno",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "LV": [
+     {
+      "sense": "when seeing someone for the first time in the morning",
+      "code": "lv",
+      "term": "labrīt",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "when seeing someone for the first time in the morning",
+      "code": "lv",
+      "term": "labs rīts",
+      "tr": null,
+      "has_entry": false
+     }
+    ],
+    "LT": [
+     {
+      "sense": "when seeing someone for the first time in the morning",
+      "code": "lt",
+      "term": "lãbas rýtas",
+      "tr": null,
+      "has_entry": false
+     }
+    ],
+    "LU": [
+     {
+      "sense": "when seeing someone for the first time in the morning",
+      "code": "lb",
+      "term": "Moien",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "when seeing someone for the first time in the morning",
+      "code": "lb",
+      "term": "gudde Moien",
+      "tr": null,
+      "has_entry": false
+     }
+    ],
+    "MT": [
+     {
+      "sense": "when seeing someone for the first time in the morning",
+      "code": "mt",
+      "term": "l-għodwa t-tajba",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "when seeing someone for the first time in the morning",
+      "code": "mt",
+      "term": "bonġu",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "when seeing someone for the first time in the morning",
+      "code": "mt",
+      "term": "bonġornu",
+      "tr": null,
+      "has_entry": false
+     }
+    ],
+    "NO": [
+     {
+      "sense": "when seeing someone for the first time in the morning",
+      "code": "no",
+      "term": "god morgen",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "when seeing someone for the first time in the morning",
+      "code": "no",
+      "term": "morn",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "PL": [
+     {
+      "sense": "when seeing someone for the first time in the morning",
+      "code": "pl",
+      "term": "dzień dobry",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "PT": [
+     {
+      "sense": "when seeing someone for the first time in the morning",
+      "code": "pt",
+      "term": "bom dia",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "RO": [
+     {
+      "sense": "when seeing someone for the first time in the morning",
+      "code": "ro",
+      "term": "bună dimineața",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "CH": [
+     {
+      "sense": "when seeing someone for the first time in the morning",
+      "code": "rm",
+      "term": "bun di",
+      "tr": null,
+      "has_entry": false
+     }
+    ],
+    "HR": [
+     {
+      "sense": "when seeing someone for the first time in the morning",
+      "code": "sh",
+      "term": "добро јутро",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "when seeing someone for the first time in the morning",
+      "code": "sh",
+      "term": "dobro jutro",
+      "tr": null,
+      "has_entry": false
+     }
+    ],
+    "SK": [
+     {
+      "sense": "when seeing someone for the first time in the morning",
+      "code": "sk",
+      "term": "dobré ráno",
+      "tr": null,
+      "has_entry": false
+     }
+    ],
+    "SI": [
+     {
+      "sense": "when seeing someone for the first time in the morning",
+      "code": "sl",
+      "term": "dobro jutro",
+      "tr": null,
+      "has_entry": false
+     }
+    ],
+    "ES": [
+     {
+      "sense": "when seeing someone for the first time in the morning",
+      "code": "es",
+      "term": "buenos días",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "when seeing someone for the first time in the morning",
+      "code": "es",
+      "term": "buen día",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "when seeing someone for the first time in the morning",
+      "code": "es",
+      "term": "buenas",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "when seeing someone for the first time in the morning",
+      "code": "es",
+      "term": "[[buenas]] [[matinas]]",
+      "tr": null,
+      "has_entry": false
+     }
+    ],
+    "SE": [
+     {
+      "sense": "when seeing someone for the first time in the morning",
+      "code": "sv",
+      "term": "god morgon",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "when seeing someone for the first time in the morning",
+      "code": "sv",
+      "term": "goder morgon",
+      "tr": null,
+      "has_entry": false
+     }
+    ]
+   }
+  },
+  {
+   "page": "hello",
+   "source": "https://en.wiktionary.org/wiki/hello",
+   "candidates": {
+    "BG": [
+     {
+      "sense": "greeting",
+      "code": "bg",
+      "term": "здра́сти",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "bg",
+      "term": "здраве́й",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "bg",
+      "term": "здраве́йте",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "CZ": [
+     {
+      "sense": "greeting",
+      "code": "cs",
+      "term": "ahoj",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "cs",
+      "term": "nazdar",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "cs",
+      "term": "čau",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "cs",
+      "term": "dobrý den",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "DK": [
+     {
+      "sense": "greeting",
+      "code": "da",
+      "term": "hej",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "da",
+      "term": "dav",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "da",
+      "term": "god dag",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "greeting",
+      "code": "da",
+      "term": "hallo",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "da",
+      "term": "halløj",
+      "tr": null,
+      "has_entry": false
+     }
+    ],
+    "NL": [
+     {
+      "sense": "greeting",
+      "code": "nl",
+      "term": "hallo",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "nl",
+      "term": "hoi",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "nl",
+      "term": "hai",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "nl",
+      "term": "hé",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "nl",
+      "term": "dag",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "nl",
+      "term": "goeiedag",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "nl",
+      "term": "goededag",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "nl",
+      "term": "goedendag",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "nl",
+      "term": "goeiendag",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "EE": [
+     {
+      "sense": "greeting",
+      "code": "et",
+      "term": "tere",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "et",
+      "term": "tervist",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "et",
+      "term": "hei",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "et",
+      "term": "tsau",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "FI": [
+     {
+      "sense": "greeting",
+      "code": "fi",
+      "term": "terve",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "fi",
+      "term": "moi",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "fi",
+      "term": "hei",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "fi",
+      "term": "moikka",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "fi",
+      "term": "tsau",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "FR": [
+     {
+      "sense": "greeting",
+      "code": "fr",
+      "term": "bonjour",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "fr",
+      "term": "salut",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "fr",
+      "term": "coucou",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "DE": [
+     {
+      "sense": "greeting",
+      "code": "de",
+      "term": "hallo",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "de",
+      "term": "guten Tag",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "de",
+      "term": "servus",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "de",
+      "term": "moin",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "de",
+      "term": "grüß Gott",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "de",
+      "term": "Tag",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "GR": [
+     {
+      "sense": "greeting",
+      "code": "el",
+      "term": "γεια",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "el",
+      "term": "γεια σου",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "el",
+      "term": "γεια σας",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "greeting",
+      "code": "el",
+      "term": "χαίρε",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "el",
+      "term": "χαίρετε",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "HU": [
+     {
+      "sense": "greeting",
+      "code": "hu",
+      "term": "szia",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "hu",
+      "term": "sziasztok",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "hu",
+      "term": "szervusz",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "hu",
+      "term": "szervusztok",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "hu",
+      "term": "heló",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "hu",
+      "term": "helló",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "hu",
+      "term": "jó napot",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "hu",
+      "term": "jó napot kívánok",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "hu",
+      "term": "üdvözlöm",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "IS": [
+     {
+      "sense": "greeting",
+      "code": "is",
+      "term": "halló",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "is",
+      "term": "hæ",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "is",
+      "term": "góðan dag",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "is",
+      "term": "góðan daginn",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "IT": [
+     {
+      "sense": "greeting",
+      "code": "it",
+      "term": "ciao",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "it",
+      "term": "salve",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "it",
+      "term": "buongiorno",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "it",
+      "term": "saluti",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "LV": [
+     {
+      "sense": "greeting",
+      "code": "lv",
+      "term": "sveiki",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "greeting",
+      "code": "lv",
+      "term": "sveiks",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "lv",
+      "term": "sveika",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "greeting",
+      "code": "lv",
+      "term": "čau",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "LT": [
+     {
+      "sense": "greeting",
+      "code": "lt",
+      "term": "labas",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "lt",
+      "term": "sveikas",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "lt",
+      "term": "sveiki",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "LU": [
+     {
+      "sense": "greeting",
+      "code": "lb",
+      "term": "hallo",
+      "tr": null,
+      "has_entry": false
+     }
+    ],
+    "MT": [
+     {
+      "sense": "greeting",
+      "code": "mt",
+      "term": "bonġu",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "mt",
+      "term": "bonswa",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "greeting",
+      "code": "mt",
+      "term": "nsellimlek",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "greeting",
+      "code": "mt",
+      "term": "nsellmilkom",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "greeting",
+      "code": "mt",
+      "term": "nsellmulek",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "greeting",
+      "code": "mt",
+      "term": "nsellmulkom",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "greeting",
+      "code": "mt",
+      "term": "ħelow",
+      "tr": null,
+      "has_entry": false
+     }
+    ],
+    "NO": [
+     {
+      "sense": "greeting",
+      "code": "nb",
+      "term": "hallo",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "nb",
+      "term": "hei",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "nb",
+      "term": "god dag",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "nb",
+      "term": "halla",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "nb",
+      "term": "heisann",
+      "tr": null,
+      "has_entry": false
+     }
+    ],
+    "PL": [
+     {
+      "sense": "greeting",
+      "code": "pl",
+      "term": "cześć",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "pl",
+      "term": "witaj",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "pl",
+      "term": "witajcie",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "greeting",
+      "code": "pl",
+      "term": "witam",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "pl",
+      "term": "dzień dobry",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "pl",
+      "term": "siema",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "pl",
+      "term": "czołem",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "pl",
+      "term": "halo",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "pl",
+      "term": "serwus",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "pl",
+      "term": "cześka",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "greeting",
+      "code": "pl",
+      "term": "siemanero",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "greeting",
+      "code": "pl",
+      "term": "hej",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "pl",
+      "term": "cze",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "greeting",
+      "code": "pl",
+      "term": "elo",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "PT": [
+     {
+      "sense": "greeting",
+      "code": "pt",
+      "term": "oi",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "pt",
+      "term": "olá",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "pt",
+      "term": "e aí?",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "RO": [
+     {
+      "sense": "greeting",
+      "code": "ro",
+      "term": "salut",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "ro",
+      "term": "bună",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "ro",
+      "term": "noroc",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "ro",
+      "term": "bună ziua",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "greeting",
+      "code": "ro",
+      "term": "servus",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "HR": [
+     {
+      "sense": "greeting",
+      "code": "sh",
+      "term": "здра̏во",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "greeting",
+      "code": "sh",
+      "term": "ћа̑о",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "greeting",
+      "code": "sh",
+      "term": "ме̏рха̄ба",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "greeting",
+      "code": "sh",
+      "term": "селам",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "greeting",
+      "code": "sh",
+      "term": "бог",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "greeting",
+      "code": "sh",
+      "term": "бок",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "greeting",
+      "code": "sh",
+      "term": "zdrȁvo",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "sh",
+      "term": "ćȃo",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "greeting",
+      "code": "sh",
+      "term": "mȅrhāba",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "greeting",
+      "code": "sh",
+      "term": "selam",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "sh",
+      "term": "bog",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "greeting",
+      "code": "sh",
+      "term": "bok",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "SK": [
+     {
+      "sense": "greeting",
+      "code": "sk",
+      "term": "ahoj",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "sk",
+      "term": "nazdar",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "greeting",
+      "code": "sk",
+      "term": "servus",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "sk",
+      "term": "dobrý deň",
+      "tr": null,
+      "has_entry": false
+     }
+    ],
+    "SI": [
+     {
+      "sense": "greeting",
+      "code": "sl",
+      "term": "žívjo",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "greeting",
+      "code": "sl",
+      "term": "zdrávo",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "greeting",
+      "code": "sl",
+      "term": "dóber dán",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "greeting",
+      "code": "sl",
+      "term": "pozdravljeni",
+      "tr": null,
+      "has_entry": false
+     }
+    ],
+    "ES": [
+     {
+      "sense": "greeting",
+      "code": "es",
+      "term": "hola",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "es",
+      "term": "holi",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "es",
+      "term": "holis",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "SE": [
+     {
+      "sense": "greeting",
+      "code": "sv",
+      "term": "hallå",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "sv",
+      "term": "hej",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "sv",
+      "term": "god dag",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "sv",
+      "term": "tjena",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "sv",
+      "term": "hejsan",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "greeting",
+      "code": "sv",
+      "term": "tja",
+      "tr": null,
+      "has_entry": true
+     }
+    ]
+   }
+  }
+ ],
+ "merci": [
+  {
+   "page": "thank you",
+   "source": "https://en.wiktionary.org/wiki/thank_you",
+   "candidates": {
+    "BG": [
+     {
+      "sense": "an expression of gratitude",
+      "code": "bg",
+      "term": "благодаря́",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "an expression of gratitude",
+      "code": "bg",
+      "term": "мерси́",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "CZ": [
+     {
+      "sense": "an expression of gratitude",
+      "code": "cs",
+      "term": "děkuji",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "an expression of gratitude",
+      "code": "cs",
+      "term": "děkuji vám",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "an expression of gratitude",
+      "code": "cs",
+      "term": "děkuji ti",
+      "tr": null,
+      "has_entry": false
+     }
+    ],
+    "DK": [
+     {
+      "sense": "an expression of gratitude",
+      "code": "da",
+      "term": "tak",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "NL": [
+     {
+      "sense": "an expression of gratitude",
+      "code": "nl",
+      "term": "dank je",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "an expression of gratitude",
+      "code": "nl",
+      "term": "dank u",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "an expression of gratitude",
+      "code": "nl",
+      "term": "bedankt",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "EE": [
+     {
+      "sense": "an expression of gratitude",
+      "code": "et",
+      "term": "aitäh",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "an expression of gratitude",
+      "code": "et",
+      "term": "aitüma",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "an expression of gratitude",
+      "code": "et",
+      "term": "tänan",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "an expression of gratitude",
+      "code": "et",
+      "term": "täname",
+      "tr": null,
+      "has_entry": false
+     }
+    ],
+    "FI": [
+     {
+      "sense": "an expression of gratitude",
+      "code": "fi",
+      "term": "kiitos",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "FR": [
+     {
+      "sense": "an expression of gratitude",
+      "code": "fr",
+      "term": "merci",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "an expression of gratitude",
+      "code": "fr",
+      "term": "je vous remercie",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "an expression of gratitude",
+      "code": "fr",
+      "term": "merci bien",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "DE": [
+     {
+      "sense": "an expression of gratitude",
+      "code": "de",
+      "term": "danke",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "an expression of gratitude",
+      "code": "de",
+      "term": "habe vielen Dank",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "an expression of gratitude",
+      "code": "de",
+      "term": "haben Sie vielen Dank",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "an expression of gratitude",
+      "code": "de",
+      "term": "ich danke schön",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "an expression of gratitude",
+      "code": "de",
+      "term": "ich danke sehr",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "an expression of gratitude",
+      "code": "de",
+      "term": "ich sage Dank",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "an expression of gratitude",
+      "code": "de",
+      "term": "danke schön",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "an expression of gratitude",
+      "code": "de",
+      "term": "danke sehr",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "an expression of gratitude",
+      "code": "de",
+      "term": "vielen Dank",
+      "tr": null,
+      "has_entry": false
+     }
+    ],
+    "GR": [
+     {
+      "sense": "an expression of gratitude",
+      "code": "el",
+      "term": "ευχαριστώ",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "an expression of gratitude",
+      "code": "el",
+      "term": "[[να είσαι καλά",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "an expression of gratitude",
+      "code": "el",
+      "term": "φχαριστώ",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "HU": [
+     {
+      "sense": "an expression of gratitude",
+      "code": "hu",
+      "term": "köszönöm",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "an expression of gratitude",
+      "code": "hu",
+      "term": "köszönjük",
+      "tr": null,
+      "has_entry": false
+     }
+    ],
+    "IS": [
+     {
+      "sense": "an expression of gratitude",
+      "code": "is",
+      "term": "takk",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "an expression of gratitude",
+      "code": "is",
+      "term": "takk fyrir",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "an expression of gratitude",
+      "code": "is",
+      "term": "þökk fyrir",
+      "tr": null,
+      "has_entry": false
+     }
+    ],
+    "IT": [
+     {
+      "sense": "an expression of gratitude",
+      "code": "it",
+      "term": "grazie",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "LV": [
+     {
+      "sense": "an expression of gratitude",
+      "code": "lv",
+      "term": "paldies",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "LT": [
+     {
+      "sense": "an expression of gratitude",
+      "code": "lt",
+      "term": "ačiū",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "an expression of gratitude",
+      "code": "lt",
+      "term": "dėkoju",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "an expression of gratitude",
+      "code": "lt",
+      "term": "dėkui",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "LU": [
+     {
+      "sense": "an expression of gratitude",
+      "code": "lb",
+      "term": "merci",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "MT": [
+     {
+      "sense": "an expression of gratitude",
+      "code": "mt",
+      "term": "grazzi",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "NO": [
+     {
+      "sense": "an expression of gratitude",
+      "code": "nb",
+      "term": "takk",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "PL": [
+     {
+      "sense": "an expression of gratitude",
+      "code": "pl",
+      "term": "dziękuję",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "PT": [
+     {
+      "sense": "an expression of gratitude",
+      "code": "pt",
+      "term": "obrigado",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "an expression of gratitude",
+      "code": "pt",
+      "term": "obrigada",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "an expression of gratitude",
+      "code": "pt",
+      "term": "valeu",
+      "tr": null,
+      "has_entry": false
+     }
+    ],
+    "RO": [
+     {
+      "sense": "an expression of gratitude",
+      "code": "ro",
+      "term": "mulțumesc",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "an expression of gratitude",
+      "code": "ro",
+      "term": "mersi",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "CH": [
+     {
+      "sense": "an expression of gratitude",
+      "code": "rm",
+      "term": "engraziel fetg",
+      "tr": null,
+      "has_entry": false
+     }
+    ],
+    "HR": [
+     {
+      "sense": "an expression of gratitude",
+      "code": "sh",
+      "term": "хва́ла",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "an expression of gratitude",
+      "code": "sh",
+      "term": "захваљивати",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "an expression of gratitude",
+      "code": "sh",
+      "term": "hvála",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "an expression of gratitude",
+      "code": "sh",
+      "term": "zahvaljivati",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "SK": [
+     {
+      "sense": "an expression of gratitude",
+      "code": "sk",
+      "term": "ďakujem",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "an expression of gratitude",
+      "code": "sk",
+      "term": "ďakujeme",
+      "tr": null,
+      "has_entry": false
+     }
+    ],
+    "SI": [
+     {
+      "sense": "an expression of gratitude",
+      "code": "sl",
+      "term": "hvála",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "ES": [
+     {
+      "sense": "an expression of gratitude",
+      "code": "es",
+      "term": "gracias",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "an expression of gratitude",
+      "code": "es",
+      "term": "muchas gracias",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "SE": [
+     {
+      "sense": "an expression of gratitude",
+      "code": "sv",
+      "term": "tack",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "an expression of gratitude",
+      "code": "sv",
+      "term": "tack så mycket",
+      "tr": null,
+      "has_entry": true
+     }
+    ]
+   }
+  }
+ ],
+ "sil-vous-plait": [
+  {
+   "page": "please",
+   "source": "https://en.wiktionary.org/wiki/please",
+   "candidates": {
+    "BG": [
+     {
+      "sense": "interjection to make a polite request",
+      "code": "bg",
+      "term": "мо́ля",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "CZ": [
+     {
+      "sense": "interjection to make a polite request",
+      "code": "cs",
+      "term": "prosím",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "DK": [
+     {
+      "sense": "interjection to make a polite request",
+      "code": "da",
+      "term": "vær så venlig",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "interjection to make a polite request",
+      "code": "da",
+      "term": "tak",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "interjection to make a polite request",
+      "code": "da",
+      "term": "gerne",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "NL": [
+     {
+      "sense": "interjection to make a polite request",
+      "code": "nl",
+      "term": "alstublieft",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "interjection to make a polite request",
+      "code": "nl",
+      "term": "gelieve",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "interjection to make a polite request",
+      "code": "nl",
+      "term": "alsjeblieft",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "interjection to make a polite request",
+      "code": "nl",
+      "term": "a.u.b.",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "interjection to make a polite request",
+      "code": "nl",
+      "term": "a.j.b.",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "EE": [
+     {
+      "sense": "interjection to make a polite request",
+      "code": "et",
+      "term": "palun",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "interjection to make a polite request",
+      "code": "et",
+      "term": "palume",
+      "tr": null,
+      "has_entry": false
+     }
+    ],
+    "FI": [
+     {
+      "sense": "interjection to make a polite request",
+      "code": "fi",
+      "term": "olkaa hyvä",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "interjection to make a polite request",
+      "code": "fi",
+      "term": "ole hyvä",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "interjection to make a polite request",
+      "code": "fi",
+      "term": "kiitos",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "interjection to make a polite request",
+      "code": "fi",
+      "term": "ole kiltti",
+      "tr": null,
+      "has_entry": false
+     }
+    ],
+    "FR": [
+     {
+      "sense": "interjection to make a polite request",
+      "code": "fr",
+      "term": "s'il vous plaît",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "interjection to make a polite request",
+      "code": "fr",
+      "term": "s'il te plaît",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "interjection to make a polite request",
+      "code": "fr",
+      "term": "S.V.P.",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "interjection to make a polite request",
+      "code": "fr",
+      "term": "prière de",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "interjection to make a polite request",
+      "code": "fr",
+      "term": "veuillez",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "DE": [
+     {
+      "sense": "interjection to make a polite request",
+      "code": "de",
+      "term": "bitte",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "GR": [
+     {
+      "sense": "interjection to make a polite request",
+      "code": "el",
+      "term": "παρακαλώ",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "HU": [
+     {
+      "sense": "interjection to make a polite request",
+      "code": "hu",
+      "term": "kérem",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "interjection to make a polite request",
+      "code": "hu",
+      "term": "legyen szíves",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "interjection to make a polite request",
+      "code": "hu",
+      "term": "kérlek",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "interjection to make a polite request",
+      "code": "hu",
+      "term": "légy szíves",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "IS": [
+     {
+      "sense": "interjection to make a polite request",
+      "code": "is",
+      "term": "plís",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "interjection to make a polite request",
+      "code": "is",
+      "term": "gerðu svo vel",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "interjection to make a polite request",
+      "code": "is",
+      "term": "takk",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "interjection to make a polite request",
+      "code": "is",
+      "term": "með leyfi",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "interjection to make a polite request",
+      "code": "is",
+      "term": "gerðu það",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "interjection to make a polite request",
+      "code": "is",
+      "term": "vinsamlega",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "IT": [
+     {
+      "sense": "interjection to make a polite request",
+      "code": "it",
+      "term": "per favore",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "interjection to make a polite request",
+      "code": "it",
+      "term": "per piacere",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "LV": [
+     {
+      "sense": "interjection to make a polite request",
+      "code": "lv",
+      "term": "lūdzu",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "LT": [
+     {
+      "sense": "interjection to make a polite request",
+      "code": "lt",
+      "term": "prašau",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "LU": [
+     {
+      "sense": "interjection to make a polite request",
+      "code": "lb",
+      "term": "wann ech gelift",
+      "tr": null,
+      "has_entry": false
+     }
+    ],
+    "MT": [
+     {
+      "sense": "interjection to make a polite request",
+      "code": "mt",
+      "term": "jekk jogħġbok",
+      "tr": null,
+      "has_entry": false
+     }
+    ],
+    "NO": [
+     {
+      "sense": "interjection to make a polite request",
+      "code": "nb",
+      "term": "vær så snill",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "interjection to make a polite request",
+      "code": "nb",
+      "term": "vennligst",
+      "tr": null,
+      "has_entry": false
+     }
+    ],
+    "PL": [
+     {
+      "sense": "interjection to make a polite request",
+      "code": "pl",
+      "term": "proszę",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "interjection to make a polite request",
+      "code": "pl",
+      "term": "poprosiłbym",
+      "tr": null,
+      "has_entry": false
+     }
+    ],
+    "PT": [
+     {
+      "sense": "interjection to make a polite request",
+      "code": "pt",
+      "term": "por favor",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "interjection to make a polite request",
+      "code": "pt",
+      "term": "faça favor",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "interjection to make a polite request",
+      "code": "pt",
+      "term": "se faz favor",
+      "tr": null,
+      "has_entry": false
+     }
+    ],
+    "RO": [
+     {
+      "sense": "interjection to make a polite request",
+      "code": "ro",
+      "term": "vă rog",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "interjection to make a polite request",
+      "code": "ro",
+      "term": "te rog",
+      "tr": null,
+      "has_entry": false
+     }
+    ],
+    "HR": [
+     {
+      "sense": "interjection to make a polite request",
+      "code": "sh",
+      "term": "мо̀лим",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "interjection to make a polite request",
+      "code": "sh",
+      "term": "mòlim",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "SK": [
+     {
+      "sense": "interjection to make a polite request",
+      "code": "sk",
+      "term": "prosím",
+      "tr": null,
+      "has_entry": false
+     }
+    ],
+    "SI": [
+     {
+      "sense": "interjection to make a polite request",
+      "code": "sl",
+      "term": "prosim",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "ES": [
+     {
+      "sense": "interjection to make a polite request",
+      "code": "es",
+      "term": "por favor",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "interjection to make a polite request",
+      "code": "es",
+      "term": "favor de",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "interjection to make a polite request",
+      "code": "es",
+      "term": "porfa",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "interjection to make a polite request",
+      "code": "es",
+      "term": "porfis",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "interjection to make a polite request",
+      "code": "es",
+      "term": "porfi",
+      "tr": null,
+      "has_entry": false
+     }
+    ],
+    "SE": [
+     {
+      "sense": "interjection to make a polite request",
+      "code": "sv",
+      "term": "tack",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "interjection to make a polite request",
+      "code": "sv",
+      "term": "snälla",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "interjection to make a polite request",
+      "code": "sv",
+      "term": "var så god",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "interjection to make a polite request",
+      "code": "sv",
+      "term": "vänligen",
+      "tr": null,
+      "has_entry": true
+     }
+    ]
+   }
+  }
+ ],
+ "au-revoir": [
+  {
+   "page": "goodbye",
+   "source": "https://en.wiktionary.org/wiki/goodbye",
+   "candidates": {
+    "BG": [
+     {
+      "sense": "",
+      "code": "bg",
+      "term": "дови́ждане",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "",
+      "code": "bg",
+      "term": "сбо́гом",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "",
+      "code": "bg",
+      "term": "на до́бър час",
+      "tr": null,
+      "has_entry": false
+     }
+    ],
+    "CZ": [
+     {
+      "sense": "",
+      "code": "cs",
+      "term": "na shledanou",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "",
+      "code": "cs",
+      "term": "sbohem",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "DK": [
+     {
+      "sense": "",
+      "code": "da",
+      "term": "farvel",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "NL": [
+     {
+      "sense": "",
+      "code": "nl",
+      "term": "tot ziens",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "",
+      "code": "nl",
+      "term": "tot weerziens",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "",
+      "code": "nl",
+      "term": "doei",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "",
+      "code": "nl",
+      "term": "doeg",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "",
+      "code": "nl",
+      "term": "dag",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "",
+      "code": "nl",
+      "term": "houdoe",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "",
+      "code": "nl",
+      "term": "ajuus",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "",
+      "code": "nl",
+      "term": "aju",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "",
+      "code": "nl",
+      "term": "hoi",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "EE": [
+     {
+      "sense": "",
+      "code": "et",
+      "term": "head aega",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "",
+      "code": "et",
+      "term": "nägemist",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "",
+      "code": "et",
+      "term": "nägemiseni",
+      "tr": null,
+      "has_entry": false
+     }
+    ],
+    "FI": [
+     {
+      "sense": "",
+      "code": "fi",
+      "term": "näkemiin",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "",
+      "code": "fi",
+      "term": "hyvästi",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "",
+      "code": "fi",
+      "term": "kuulemiin",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "FR": [
+     {
+      "sense": "",
+      "code": "fr",
+      "term": "bon vent",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "",
+      "code": "fr",
+      "term": "au revoir",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "",
+      "code": "fr",
+      "term": "adieu",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "",
+      "code": "fr",
+      "term": "salut",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "DE": [
+     {
+      "sense": "",
+      "code": "de",
+      "term": "auf Wiedersehen",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "",
+      "code": "de",
+      "term": "auf Wiederschauen",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "",
+      "code": "de",
+      "term": "auf Wiederhören",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "",
+      "code": "de",
+      "term": "tschüss",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "",
+      "code": "de",
+      "term": "tschau",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "",
+      "code": "de",
+      "term": "Gott befohlen",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "",
+      "code": "de",
+      "term": "adieu",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "",
+      "code": "de",
+      "term": "lebe wohl",
+      "tr": null,
+      "has_entry": false
+     }
+    ],
+    "GR": [
+     {
+      "sense": "",
+      "code": "el",
+      "term": "αντίο",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "",
+      "code": "el",
+      "term": "γεια",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "",
+      "code": "el",
+      "term": "τα λέμε",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "HU": [
+     {
+      "sense": "",
+      "code": "hu",
+      "term": "viszlát",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "",
+      "code": "hu",
+      "term": "viszontlátásra",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "",
+      "code": "hu",
+      "term": "agyő",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "IS": [
+     {
+      "sense": "",
+      "code": "is",
+      "term": "bless",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "",
+      "code": "is",
+      "term": "blessaður",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "",
+      "code": "is",
+      "term": "vertu blessaður",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "",
+      "code": "is",
+      "term": "vertu bless",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "",
+      "code": "is",
+      "term": "vertu sæll",
+      "tr": null,
+      "has_entry": false
+     }
+    ],
+    "IT": [
+     {
+      "sense": "",
+      "code": "it",
+      "term": "arrivederci",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "",
+      "code": "it",
+      "term": "addio",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "",
+      "code": "it",
+      "term": "arrivederla",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "",
+      "code": "it",
+      "term": "ciao",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "LV": [
+     {
+      "sense": "",
+      "code": "lv",
+      "term": "atā",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "",
+      "code": "lv",
+      "term": "visu labu",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "",
+      "code": "lv",
+      "term": "uz redzēšanos",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "",
+      "code": "lv",
+      "term": "sveiks",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "LT": [
+     {
+      "sense": "",
+      "code": "lt",
+      "term": "viso gero",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "",
+      "code": "lt",
+      "term": "sudie",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "",
+      "code": "lt",
+      "term": "iki pasimatymo",
+      "tr": null,
+      "has_entry": false
+     }
+    ],
+    "LU": [
+     {
+      "sense": "",
+      "code": "lb",
+      "term": "äddi",
+      "tr": null,
+      "has_entry": false
+     }
+    ],
+    "MT": [
+     {
+      "sense": "",
+      "code": "mt",
+      "term": "ċaw",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "",
+      "code": "mt",
+      "term": "ċaw ċaw",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "",
+      "code": "mt",
+      "term": "saħħa",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "NO": [
+     {
+      "sense": "",
+      "code": "nb",
+      "term": "adjø",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "",
+      "code": "nb",
+      "term": "farvel",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "",
+      "code": "nb",
+      "term": "ha det bra",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "",
+      "code": "nb",
+      "term": "ha det",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "",
+      "code": "nb",
+      "term": "ses",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "",
+      "code": "nb",
+      "term": "snakkes",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "",
+      "code": "nb",
+      "term": "hei",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "PL": [
+     {
+      "sense": "",
+      "code": "pl",
+      "term": "żegnaj",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "",
+      "code": "pl",
+      "term": "bywaj",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "",
+      "code": "pl",
+      "term": "do widzenia",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "PT": [
+     {
+      "sense": "",
+      "code": "pt",
+      "term": "adeus",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "",
+      "code": "pt",
+      "term": "até-logo",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "",
+      "code": "pt",
+      "term": "até mais ver",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "",
+      "code": "pt",
+      "term": "passe-bem",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "",
+      "code": "pt",
+      "term": "tchau",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "RO": [
+     {
+      "sense": "",
+      "code": "ro",
+      "term": "la revedere",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "",
+      "code": "ro",
+      "term": "pa",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "",
+      "code": "ro",
+      "term": "adio",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "CH": [
+     {
+      "sense": "",
+      "code": "rm",
+      "term": "a revair",
+      "tr": null,
+      "has_entry": false
+     }
+    ],
+    "HR": [
+     {
+      "sense": "",
+      "code": "sh",
+      "term": "до виђења",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "",
+      "code": "sh",
+      "term": "довиђења",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "",
+      "code": "sh",
+      "term": "збогом",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "",
+      "code": "sh",
+      "term": "поздрав",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "",
+      "code": "sh",
+      "term": "do viđenja",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "",
+      "code": "sh",
+      "term": "doviđenja",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "",
+      "code": "sh",
+      "term": "zbogom",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "",
+      "code": "sh",
+      "term": "pozdrav",
+      "tr": null,
+      "has_entry": true
+     }
+    ],
+    "SK": [
+     {
+      "sense": "",
+      "code": "sk",
+      "term": "zbohom",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "",
+      "code": "sk",
+      "term": "do videnia",
+      "tr": null,
+      "has_entry": false
+     }
+    ],
+    "SI": [
+     {
+      "sense": "",
+      "code": "sl",
+      "term": "adíjo",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "",
+      "code": "sl",
+      "term": "čáo",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "",
+      "code": "sl",
+      "term": "nasvídenje",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "",
+      "code": "sl",
+      "term": "lép pozdràv",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "",
+      "code": "sl",
+      "term": "sréčno",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "",
+      "code": "sl",
+      "term": "zbogom",
+      "tr": null,
+      "has_entry": false
+     },
+     {
+      "sense": "",
+      "code": "sl",
+      "term": "zbógom",
+      "tr": null,
+      "has_entry": false
+     }
+    ],
+    "ES": [
+     {
+      "sense": "",
+      "code": "es",
+      "term": "adiós",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "",
+      "code": "es",
+      "term": "hasta luego",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "",
+      "code": "es",
+      "term": "hasta la vista",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "",
+      "code": "es",
+      "term": "hasta siempre",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "",
+      "code": "es",
+      "term": "hasta pronto",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "",
+      "code": "es",
+      "term": "nos vemos",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "",
+      "code": "es",
+      "term": "gudbay",
+      "tr": null,
+      "has_entry": false
+     }
+    ],
+    "SE": [
+     {
+      "sense": "",
+      "code": "sv",
+      "term": "adjö",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "",
+      "code": "sv",
+      "term": "hej då",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "",
+      "code": "sv",
+      "term": "hej",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "",
+      "code": "sv",
+      "term": "farväl",
+      "tr": null,
+      "has_entry": true
+     },
+     {
+      "sense": "",
+      "code": "sv",
+      "term": "på återseende",
+      "tr": null,
+      "has_entry": true
+     }
+    ]
+   }
+  }
+ ]
+}

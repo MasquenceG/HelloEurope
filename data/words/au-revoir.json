@@ -1,0 +1,266 @@
+{
+ "id": "au-revoir",
+ "fr": "Au revoir",
+ "entries": [
+  {
+   "country": "DE",
+   "lang": "de",
+   "native": "auf Wiedersehen",
+   "term": "auf Wiedersehen",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "https://en.wiktionary.org/wiki/goodbye"
+  },
+  {
+   "country": "BG",
+   "lang": "bg",
+   "native": "довиждане",
+   "term": "doviždane",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "https://en.wiktionary.org/wiki/goodbye"
+  },
+  {
+   "country": "HR",
+   "lang": "hr",
+   "native": "do viđenja",
+   "term": "do viđenja",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "https://en.wiktionary.org/wiki/goodbye"
+  },
+  {
+   "country": "DK",
+   "lang": "da",
+   "native": "farvel",
+   "term": "farvel",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "https://en.wiktionary.org/wiki/goodbye"
+  },
+  {
+   "country": "ES",
+   "lang": "es",
+   "native": "adiós",
+   "term": "adiós",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "https://en.wiktionary.org/wiki/goodbye"
+  },
+  {
+   "country": "EE",
+   "lang": "et",
+   "native": "head aega",
+   "term": "head aega",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "https://en.wiktionary.org/wiki/goodbye"
+  },
+  {
+   "country": "FI",
+   "lang": "fi",
+   "native": "näkemiin",
+   "term": "näkemiin",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "https://en.wiktionary.org/wiki/goodbye"
+  },
+  {
+   "country": "FR",
+   "lang": "fr",
+   "native": "au revoir",
+   "term": "au revoir",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "https://en.wiktionary.org/wiki/goodbye"
+  },
+  {
+   "country": "GR",
+   "lang": "el",
+   "native": "αντίο",
+   "term": "antío",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "https://en.wiktionary.org/wiki/goodbye"
+  },
+  {
+   "country": "HU",
+   "lang": "hu",
+   "native": "viszlát",
+   "term": "viszlát",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "https://en.wiktionary.org/wiki/goodbye"
+  },
+  {
+   "country": "IS",
+   "lang": "is",
+   "native": "bless",
+   "term": "bless",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "https://en.wiktionary.org/wiki/goodbye"
+  },
+  {
+   "country": "IT",
+   "lang": "it",
+   "native": "arrivederci",
+   "term": "arrivederci",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "https://en.wiktionary.org/wiki/goodbye"
+  },
+  {
+   "country": "LV",
+   "lang": "lv",
+   "native": "atā",
+   "term": "atā",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "https://en.wiktionary.org/wiki/goodbye"
+  },
+  {
+   "country": "LT",
+   "lang": "lt",
+   "native": "viso gero",
+   "term": "viso gero",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "https://en.wiktionary.org/wiki/goodbye"
+  },
+  {
+   "country": "LU",
+   "lang": "lb",
+   "native": "äddi",
+   "term": "äddi",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "https://en.wiktionary.org/wiki/goodbye"
+  },
+  {
+   "country": "MT",
+   "lang": "mt",
+   "native": "ċaw",
+   "term": "ċaw",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "https://en.wiktionary.org/wiki/goodbye"
+  },
+  {
+   "country": "NO",
+   "lang": "nb",
+   "native": "adjø",
+   "term": "adjø",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "https://en.wiktionary.org/wiki/goodbye"
+  },
+  {
+   "country": "NL",
+   "lang": "nl",
+   "native": "tot ziens",
+   "term": "tot ziens",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "https://en.wiktionary.org/wiki/goodbye"
+  },
+  {
+   "country": "PL",
+   "lang": "pl",
+   "native": "do widzenia",
+   "term": "do widzenia",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "https://en.wiktionary.org/wiki/goodbye"
+  },
+  {
+   "country": "PT",
+   "lang": "pt",
+   "native": "adeus",
+   "term": "adeus",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "https://en.wiktionary.org/wiki/goodbye"
+  },
+  {
+   "country": "RO",
+   "lang": "ro",
+   "native": "la revedere",
+   "term": "la revedere",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "https://en.wiktionary.org/wiki/goodbye"
+  },
+  {
+   "country": "SK",
+   "lang": "sk",
+   "native": "zbohom",
+   "term": "zbohom",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "https://en.wiktionary.org/wiki/goodbye"
+  },
+  {
+   "country": "SI",
+   "lang": "sl",
+   "native": "adíjo",
+   "term": "adíjo",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "https://en.wiktionary.org/wiki/goodbye"
+  },
+  {
+   "country": "SE",
+   "lang": "sv",
+   "native": "adjö",
+   "term": "adjö",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "https://en.wiktionary.org/wiki/goodbye"
+  },
+  {
+   "country": "CZ",
+   "lang": "cs",
+   "native": "na shledanou",
+   "term": "na shledanou",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "https://en.wiktionary.org/wiki/goodbye"
+  },
+  {
+   "country": "CH",
+   "lang": "rm",
+   "native": "a revair",
+   "term": "a revair",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "https://en.wiktionary.org/wiki/goodbye"
+  }
+ ]
+}

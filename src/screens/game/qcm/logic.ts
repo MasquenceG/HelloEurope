@@ -25,9 +25,9 @@ export function feedbackDetail(entry: WordEntry): string {
   return parts.filter(Boolean).join(' · ');
 }
 
-export function promptText(variant: QcmVariant): string {
+export function promptText(variant: QcmVariant, frWord = 'ce mot', langName = 'cette langue'): string {
   switch (variant) {
-    case 'language': return 'Dans quelle langue dit-on ce mot ?';
+    case 'word': return `Comment dit-on « ${frWord} » en ${langName} ?`;
     case 'country': return 'Dans quel pays dit-on ce mot ?';
   }
 }

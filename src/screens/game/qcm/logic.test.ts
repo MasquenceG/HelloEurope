@@ -28,5 +28,6 @@ describe('qcm logic', () => {
   });
   it('promptText', () => {
     expect(promptText('country')).toMatch(/pays/);
+    expect(promptText('word', 'Merci', 'grec')).toBe('Comment dit-on « Merci » en grec ?');
   });
 });

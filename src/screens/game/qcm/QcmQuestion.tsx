@@ -1,4 +1,6 @@
 import { useState } from 'preact/hooks';
+import { getCountry } from '../../../data/countries';
+import { getWord } from '../../../data/words';
 import type { CountryCode } from '../../../types';
 import { useSpeak } from '../../../audio/useSpeak';
 import type { Question } from '../../../core/session';
@@ -22,9 +24,18 @@ const STYLE: Record<ChoiceStatus, { border: string; mark: string; bg: string }> 
 };
 
 function Prompt({ question }: { question: Qcm }) {
-  const { entry, wordId } = question;
+  const { entry, wordId, variant } = question;
   const { available } = useSpeak(entry, wordId);
   const accent = 'var(--qcm)';
+  if (variant === 'word') {
+    const c = getCountry(entry.country);
+    return (
+      <div style={{ background: 'var(--panel)', border: '1px solid var(--line-2)', borderRadius: "24px", padding: "16px", textAlign: 'center' }}>
+        <p style={{ margin: "0px", fontSize: "34px", fontWeight: 800, overflowWrap: 'anywhere' }}>{c?.nameFr ?? entry.country}</p>
+        <p style={{ margin: '4px 0 0', fontSize: "15px", color: 'var(--muted)' }}>{c?.langNameFr ?? entry.lang}</p>
+      </div>
+    );
+  }
   return (
     <div style={{ background: 'var(--panel)', border: '1px solid var(--line-2)', borderRadius: "24px", padding: "16px", display: 'flex', flexDirection: 'column', gap: "12px" }}>
       <div style={{ textAlign: 'center' }}>
@@ -51,7 +62,7 @@ export function QcmQuestion({ question, onAnswer, onContinue }: Props) {
 
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: "12px", flex: 1, paddingTop: "16px" }}>
-      <h2 style={{ margin: "0px", fontSize: "18px" }}>{promptText(question.variant)}</h2>
+      <h2 style={{ margin: "0px", fontSize: "18px" }}>{promptText(question.variant, getWord(question.wordId)?.fr, getCountry(question.country)?.langNameFr?.toLowerCase())}</h2>
       <Prompt question={question} />
       <div role="group" aria-label="Réponses" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: "10px" }}>
         {question.choices.map((c) => {

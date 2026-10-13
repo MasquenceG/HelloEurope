@@ -1,0 +1,53 @@
+name: Deploy to Azure Static Web Apps
+
+# Se déclenche uniquement quand un fichier qui change le build de l'app est modifié.
+# Les changements de docs/, tools/, tests-e2e/, README, etc. ne déploient pas.
+on:
+  push:
+    branches:
+      - main
+      - claude/hello-europe-ui-ux-design-rjljdm
+    paths:
+      - 'src/**'
+      - 'data/words/**'     # les mots sont embarqués dans le bundle
+      - 'public/**'
+      - 'index.html'
+      - 'package.json'
+      - 'package-lock.json'
+      - 'vite.config.ts'
+      - 'tsconfig.json'
+      - '.github/workflows/deploy.yml'
+  workflow_dispatch:
+
+concurrency:
+  group: deploy
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  build_and_deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm test
+      - run: npm run build
+
+      - name: Deploy dist/ to Azure Static Web Apps
+        uses: Azure/static-web-apps-deploy@v1
+        with:
+          azure_static_web_apps_api_token: ${{ secrets.AZURE_STATIC_WEB_APPS_API_TOKEN }}
+          action: upload
+          app_location: dist
+          api_location: ''
+          skip_app_build: true
+          skip_api_build: true

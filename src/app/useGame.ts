@@ -22,7 +22,8 @@ export interface GameState {
 
 /**
  * Pilote une partie : charge réglages + progression, génère la session, enregistre les réponses.
- * Une réponse fausse remet la question en fin de file (une seule fois).
+ * Une réponse fausse remet la question en fin de file (une seule fois), sauf en QCM :
+ * 10 questions, un pays une seule fois.
  */
 export function useGame(mode: Mode, wordId?: WordId, qcmVariant?: QcmVariant): GameState {
   const [status, setStatus] = useState<GameState['status']>('loading');
@@ -64,7 +65,7 @@ export function useGame(mode: Mode, wordId?: WordId, qcmVariant?: QcmVariant): G
     await store.saveProgress(nextProgress(prev, correct, Date.now()));
     if (correct) setCorrectCount((n) => n + 1);
     const key = `${q.wordId}:${q.country}`;
-    if (!correct && !requeued.current.has(key)) {
+    if (!correct && mode !== 'qcm' && !requeued.current.has(key)) {
       requeued.current.add(key);
       setQueue((qs) => [...qs, q]);
     }

@@ -6,7 +6,7 @@ Maquettes : direction **F** (carte plein écran + tiroir de jeu), avec 4 modes :
 
 | Sujet | Choix |
 |---|---|
-| Périmètre | Langues de l'espace Schengen (29 pays, 26 langues, voir `docs/LANGUES.md`) |
+| Périmètre | Langues de l'espace Schengen (26 pays, 26 langues, une langue = un pays, voir `docs/LANGUES.md`) |
 | Architecture | 100 % frontend, aucune donnée serveur, tout en local sur le téléphone |
 | Stack | Vite + TypeScript + Preact, `vite-plugin-pwa` (Workbox) |
 | Stockage | IndexedDB (progression, réglages) via `idb` |
@@ -56,10 +56,11 @@ Chaque phase se termine par un état déployable (build statique).
 
 ## Décisions de périmètre (validées)
 
-- **Une langue par pays**, 29 pays Schengen, 26 langues distinctes (voir `docs/LANGUES.md`).
-- Belgique : néerlandais (flamand). Suisse : romanche. Luxembourg : luxembourgeois. Finlande : finnois. Norvège : norvégien bokmål.
-- Langue partagée (allemand : DE, AT, LI ; néerlandais : BE, NL) : « Trouve le pays » accepte tous les pays concernés.
-- La France est incluse pour la carte et le jeu « Trouve le pays » ; son mot (« Bonjour ») sert de repère.
+- **Une langue = un pays** : 26 pays, 26 langues (voir `docs/LANGUES.md`).
+- Retirés car leur langue est déjà prise : Autriche et Liechtenstein (allemand, gardé pour l'Allemagne). Belgique retirée aussi (néerlandais gardé pour les Pays-Bas), à confirmer.
+- Suisse : romanche. Luxembourg : luxembourgeois. Finlande : finnois. Norvège : norvégien bokmål.
+- « Trouve le pays » n'a donc plus de langue ambiguë : une réponse correcte par mot.
+- La France est incluse ; son mot (« Bonjour ») sert de repère.
 - Hébergement : Azure via GitHub Actions, à voir plus tard (site statique, rien à décider avant la fin de l'app).
 
 ## Questions ouvertes

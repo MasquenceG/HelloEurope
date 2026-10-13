@@ -1,0 +1,6 @@
+/* Polices auto-hébergées (aucun CDN). À importer depuis main : import './pwa/fonts.css'; */
+@import '@fontsource-variable/sora';
+
+:root {
+  --font-sans: 'Sora Variable', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}

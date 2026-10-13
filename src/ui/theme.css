@@ -1,0 +1,34 @@
+/* Thème sombre par défaut (direction F). Couleurs des modes alignées sur les maquettes. */
+:root {
+  color-scheme: dark;
+  --bg: #0a0f1f;
+  --land: #121e3e;
+  --panel: #12172b;
+  --panel-2: #0f1730;
+  --line: #232a47;
+  --line-2: #2a3558;
+  --text: #f4f4f5;
+  --muted: #a1a1aa;
+  --learn: #ffd166;
+  --qcm: #7ce3c4;
+  --write: #8eb8ff;
+  --find: #ff9fb8;
+  --ok: #7ce3c4;
+  --ko: #ffb27a;
+  --on-accent: #14110a;
+  --radius: 18px;
+  --tap: 44px;
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+}
+* { box-sizing: border-box; }
+html, body, #app { height: 100%; margin: 0; }
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans, system-ui, sans-serif);
+  -webkit-tap-highlight-color: transparent;
+}
+button { font: inherit; color: inherit; cursor: pointer; min-height: var(--tap); }
+button:disabled { opacity: 0.5; cursor: not-allowed; }
+:focus-visible { outline: 3px solid var(--write); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }

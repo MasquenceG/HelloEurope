@@ -1,7 +1,8 @@
 import { render } from 'preact';
+import './pwa/fonts.css';
+import './ui/theme.css';
+import { initPwa } from './pwa/register';
+import { App } from './app/App';
 
-function App() {
-  return <main>Hello Europe</main>;
-}
-
+initPwa();
 render(<App />, document.getElementById('app')!);

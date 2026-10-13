@@ -53,7 +53,7 @@ try {
   await page.reload();
   await page.waitForSelector('#app *', { timeout: 5000 });
   const text = await page.locator('#app').innerText();
-  assert.match(text, /Hello Europe/);
+  assert.match(text, /Pays à réviser/);
   // Navigation vers une route inconnue : fallback SPA hors-ligne
   await page.goto(URL + 'quelque/route');
   await page.waitForSelector('#app *', { timeout: 5000 });

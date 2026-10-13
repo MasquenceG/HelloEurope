@@ -1,6 +1,7 @@
 import { useRef, useState } from 'preact/hooks';
 import { version } from '../../package.json';
 import { getStore } from '../core/store';
+import { forceUpdate } from '../pwa/register';
 import './home/home.css';
 import { AudioDiag } from './home/AudioDiag';
 import { IconBack } from './home/icons';
@@ -9,6 +10,17 @@ export function About() {
   const fileRef = useRef<HTMLInputElement>(null);
   const [msg, setMsg] = useState<{ ok: boolean; text: string } | null>(null);
   const [confirming, setConfirming] = useState(false);
+  const [updating, setUpdating] = useState(false);
+  const [updateMsg, setUpdateMsg] = useState<string | null>(null);
+
+  const doForceUpdate = async () => {
+    setUpdating(true);
+    setUpdateMsg('Mise à jour en cours…');
+    const r = await forceUpdate();
+    if (r === 'offline') setUpdateMsg('Impossible hors connexion : connecte-toi, puis réessaie. L\'app actuelle reste utilisable.');
+    else if (r === 'error') setUpdateMsg('La mise à jour a échoué. Réessaie.');
+    if (r !== 'reloading') setUpdating(false);
+  };
 
   const doExport = async () => {
     try {
@@ -56,7 +68,10 @@ export function About() {
       <section class="hx-card">
         <h2>Hello Europe</h2>
         <p>Apprendre quelques mots de politesse dans les langues européennes. Tout reste sur ton téléphone, même sans connexion.</p>
-        <p style={{ marginBottom: 0 }}>Version {version}</p>
+        <p>Version {version}</p>
+        <p>Si l'app n'affiche pas la dernière version, force la mise à jour. Ta progression est conservée.</p>
+        <button type="button" class="hx-btn" disabled={updating} onClick={() => void doForceUpdate()}>Forcer la mise à jour</button>
+        {updateMsg && <p role="status" style={{ marginBottom: 0 }}>{updateMsg}</p>}
       </section>
 
       <section class="hx-card" aria-labelledby="attr">

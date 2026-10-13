@@ -37,6 +37,37 @@ export async function updateServiceWorker(): Promise<void> {
   await updateSW?.(true);
 }
 
+export type ForceUpdateResult = 'reloading' | 'offline' | 'error';
+
+/**
+ * Force la mise à jour : vérifie d'abord que le serveur répond (sinon on garde le cache
+ * actuel, indispensable hors connexion), puis désinscrit le service worker, vide les caches
+ * de l'app et recharge. La progression (IndexedDB) n'est pas touchée.
+ */
+export async function forceUpdate(): Promise<ForceUpdateResult> {
+  try {
+    if (!navigator.onLine) return 'offline';
+    const res = await fetch(`${import.meta.env.BASE_URL}index.html`, { cache: 'no-store' });
+    if (!res.ok) return 'offline';
+  } catch {
+    return 'offline';
+  }
+  try {
+    if ('serviceWorker' in navigator) {
+      const regs = await navigator.serviceWorker.getRegistrations();
+      await Promise.all(regs.map((r) => r.unregister()));
+    }
+    if ('caches' in window) {
+      const keys = await caches.keys();
+      await Promise.all(keys.map((k) => caches.delete(k)));
+    }
+    location.reload();
+    return 'reloading';
+  } catch {
+    return 'error';
+  }
+}
+
 /** Déclenche la boîte d'installation native (si disponible). Renvoie true si acceptée. */
 export async function install(): Promise<boolean> {
   const ev = deferredPrompt;

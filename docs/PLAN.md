@@ -13,7 +13,7 @@ Maquettes : direction **F** (carte plein écran + tiroir de jeu), avec 4 modes :
 | Carte | SVG simplifié (Natural Earth, domaine public) via mapshaper, micro-États (LU, MT, LI) en pastilles |
 | Voix | Web Speech API en priorité, repli sur des clips audio pré-générés et embarqués (voir risque audio) |
 | Révision | Boîtes de Leitner (5 niveaux) par couple (mot, langue) et par mode |
-| Hébergement | GitHub Pages (statique) |
+| Hébergement | Azure via GitHub Actions (site statique), à décider plus tard |
 | Tests | Vitest (logique), Playwright (parcours + test hors-ligne) |
 
 ## Modèle de données
@@ -45,7 +45,7 @@ Progression (IndexedDB) : `{ wordId, lang, mode, box, due, seen, wrong }`. Régl
 9. **PWA hors-ligne** : manifest, icônes, précache complet (données, SVG, audio, polices auto-hébergées), bouton « installer », écran « disponible hors-ligne », mise à jour douce.
 10. **Finition** : accessibilité (contraste, cibles 44 px, `prefers-reduced-motion`), perf, sauvegarde/restauration de la progression (export JSON), README final.
 
-Chaque phase se termine par un état déployable.
+Chaque phase se termine par un état déployable (build statique).
 
 ## Risques
 
@@ -60,7 +60,7 @@ Chaque phase se termine par un état déployable.
 - Belgique : néerlandais (flamand). Suisse : romanche. Luxembourg : luxembourgeois. Finlande : finnois. Norvège : norvégien bokmål.
 - Langue partagée (allemand : DE, AT, LI ; néerlandais : BE, NL) : « Trouve le pays » accepte tous les pays concernés.
 - La France est incluse pour la carte et le jeu « Trouve le pays » ; son mot (« Bonjour ») sert de repère.
-- Hébergement : GitHub Pages (hébergement statique gratuit, sans serveur à gérer).
+- Hébergement : Azure via GitHub Actions, à voir plus tard (site statique, rien à décider avant la fin de l'app).
 
 ## Questions ouvertes
 

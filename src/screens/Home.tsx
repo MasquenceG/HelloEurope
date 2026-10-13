@@ -34,9 +34,8 @@ export function Home() {
   const states = useMemo(() => {
     const out: Partial<Record<CountryCode, MapState>> = {};
     for (const c of COUNTRIES) {
-      const st = levels[c.code].state;
-      // Sélection partielle : les pays à réviser et non maîtrisés ressortent en bleu.
-      out[c.code] = subset && selected.includes(c.code) && st !== 'mastered' ? 'selected' : st;
+      // Sélection partielle : les pays désactivés passent en gris, les autres gardent leur état.
+      out[c.code] = subset && !selected.includes(c.code) ? 'disabled' : levels[c.code].state;
     }
     return out;
   }, [levels, subset, selected]);

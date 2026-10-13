@@ -2,7 +2,7 @@ import type { CountryCode } from '../types';
 import { COUNTRY_CENTROIDS, COUNTRY_PATHS, CONTEXT_PATH, VIEWBOX } from './europe.generated';
 import { COUNTRY_NAMES_FR } from './names';
 
-export type MapState = 'unknown' | 'learning' | 'mastered' | 'selected' | 'correct' | 'wrong';
+export type MapState = 'unknown' | 'learning' | 'mastered' | 'selected' | 'correct' | 'wrong' | 'disabled';
 
 export interface EuropeMapProps {
   states: Partial<Record<CountryCode, MapState>>;
@@ -19,10 +19,10 @@ export const SMALL_COUNTRIES: readonly CountryCode[] = ['LU', 'MT', 'CH', 'SI', 
 const CODES = Object.keys(COUNTRY_PATHS) as CountryCode[];
 const STATE_FR: Record<MapState, string> = {
   unknown: 'à découvrir', learning: 'en cours', mastered: 'maîtrisé',
-  selected: 'sélectionné', correct: 'bonne réponse', wrong: 'erreur',
+  selected: 'sélectionné', correct: 'bonne réponse', wrong: 'erreur', disabled: 'désactivé',
 };
 // Rendu au-dessus des autres pour que les contours ne soient pas rognés.
-const Z: Record<MapState, number> = { unknown: 0, learning: 0, mastered: 0, wrong: 1, selected: 2, correct: 2 };
+const Z: Record<MapState, number> = { unknown: 0, learning: 0, mastered: 0, wrong: 1, selected: 2, correct: 2, disabled: 0 };
 
 const PILL_R = 21; // rayon de la pastille (unités viewBox, ~10 px à 390 px de large)
 const HIT_R = 52; // zone tactile : diamètre ~46 px pour une carte de 358 px de large (>= 44 px)
@@ -41,6 +41,7 @@ const CSS = `
 
 interface Look { fill: string; stroke: string; sw: number; dash?: string; pill: string; pillText: string; glyph?: string }
 const LOOK: Record<MapState, Look> = {
+  disabled: { fill: '#2A2D36', stroke: '#4A4F5E', sw: 1, pill: '#3A3E4A', pillText: '#8A8F9E', glyph: '–' },
   unknown: { fill: '#121E3E', stroke: '#31457A', sw: 1, pill: '#1B2B57', pillText: '#B9C6E8' },
   learning: { fill: 'url(#he-p-learning)', stroke: '#7CE3C4', sw: 1.2, pill: '#7CE3C4', pillText: '#0A0F1F', glyph: '…' },
   mastered: { fill: '#FFD166', stroke: '#FFF0C2', sw: 1.2, pill: '#FFD166', pillText: '#0A0F1F', glyph: '★' },

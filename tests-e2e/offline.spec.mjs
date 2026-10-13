@@ -8,7 +8,7 @@ const PORT = 4173;
 const URL = `http://localhost:${PORT}/`;
 execSync('npm run build', { stdio: 'inherit' });
 
-const server = spawn('npx', ['vite', 'preview', '--port', String(PORT), '--strictPort'], { stdio: 'pipe' });
+const server = spawn(process.execPath, ['node_modules/vite/bin/vite.js', 'preview', '--port', String(PORT), '--strictPort'], { stdio: 'ignore' });
 const stop = () => server.kill('SIGTERM');
 process.on('exit', stop);
 
@@ -23,13 +23,19 @@ async function waitServer() {
 let browser;
 try {
   await waitServer();
-  browser = await chromium.launch({ executablePath: process.env.CHROMIUM_PATH || '/opt/pw-browsers/chromium', args: ['--no-sandbox'] });
+  browser = await chromium.launch({ executablePath: process.env.CHROMIUM_PATH || '/opt/pw-browsers/chromium', args: ['--no-sandbox', '--no-proxy-server'] });
   const context = await browser.newContext();
   const page = await context.newPage();
-  await page.goto(URL);
+  await page.goto(URL, { timeout: 15000 });
 
   // Attend un service worker actif qui contrôle (ou a fini d'installer) la page.
-  await page.evaluate(async () => { await navigator.serviceWorker.ready; });
+  await page.evaluate(async () => {
+    for (let i = 0; i < 100; i++) {
+      if ((await navigator.serviceWorker.getRegistration())?.active?.state === 'activated') return;
+      await new Promise((r) => setTimeout(r, 150));
+    }
+    throw new Error('service worker jamais activé');
+  });
   const cached = await page.evaluate(async () => {
     const keys = await caches.keys();
     let n = 0;

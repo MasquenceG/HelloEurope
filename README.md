@@ -11,12 +11,14 @@ PWA mobile (dark mode first) pour apprendre **Bonjour**, **Merci**, **S'il vous 
 
 ## État
 
-Phase actuelle : conception UI-UX (4 directions proposées, choix à faire). Pas encore de code applicatif.
+Phase actuelle : conception terminée (direction F retenue), plan dans [`docs/PLAN.md`](docs/PLAN.md). Pas encore de code applicatif.
+
+Périmètre : langues de l'espace Schengen. Modes de jeu : Apprendre, QCM, Écrire (facile/difficile), Trouve le pays. 100 % local, sans serveur.
 
 ## TODO
 
-- [ ] Choisir la direction UI-UX (A Atlas / B Cartes / C Liste / D Parcours)
-- [ ] Fixer la liste des langues (voir ci-dessous)
+- [x] Choisir la direction UI-UX (F)
+- [ ] Fixer la liste des langues Schengen et répondre aux questions ouvertes de `docs/PLAN.md`
 - [ ] Langues qui ne se prêtent pas à une translittération lisible pour un francophone : à lister ici au fur et à mesure (à confirmer avec des locuteurs)
 - [ ] Format de données des mots (extensible)
 - [ ] Audio hors-ligne (enregistrements ou synthèse vocale du navigateur ?)

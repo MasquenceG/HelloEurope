@@ -22,23 +22,17 @@ const STYLE: Record<ChoiceStatus, { border: string; mark: string; bg: string }> 
 };
 
 function Prompt({ question }: { question: Qcm }) {
-  const { entry, wordId, variant } = question;
+  const { entry, wordId } = question;
   const { available } = useSpeak(entry, wordId);
   const accent = 'var(--qcm)';
-  const showWord = variant !== 'listen' || available === false;
   return (
     <div style={{ background: 'var(--panel)', border: '1px solid var(--line-2)', borderRadius: "24px", padding: "16px", display: 'flex', flexDirection: 'column', gap: "12px" }}>
-      {showWord && (
-        <div style={{ textAlign: 'center' }}>
-          <p style={{ margin: "0px", fontSize: "34px", fontWeight: 800, overflowWrap: 'anywhere' }}>{entry.term}</p>
-          {variant !== 'listen' && entry.reads && (
-            <p style={{ margin: '4px 0 0', fontSize: "15px", color: 'var(--muted)' }}>Se lit <strong style={{ color: 'var(--text)' }}>{entry.reads}</strong></p>
-          )}
-          {variant === 'listen' && (
-            <p style={{ margin: '8px 0 0', fontSize: "14px", color: 'var(--muted)' }}>Audio indisponible : voici le mot à la place.</p>
-          )}
-        </div>
-      )}
+      <div style={{ textAlign: 'center' }}>
+        <p style={{ margin: "0px", fontSize: "34px", fontWeight: 800, overflowWrap: 'anywhere' }}>{entry.term}</p>
+        {entry.reads && (
+          <p style={{ margin: '4px 0 0', fontSize: "15px", color: 'var(--muted)' }}>Se lit <strong style={{ color: 'var(--text)' }}>{entry.reads}</strong></p>
+        )}
+      </div>
       {available !== false && <ListenButton entry={entry} wordId={wordId} background={accent} withSlow />}
     </div>
   );

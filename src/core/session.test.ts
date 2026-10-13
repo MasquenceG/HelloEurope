@@ -30,7 +30,7 @@ describe('generateSession', () => {
   const word = makeWord(() => 'mo-t');
 
   it('QCM : 4 choix sans doublon (libellé), bonne réponse présente, tous les variants', () => {
-    for (const variant of ['language', 'country', 'listen'] as const) {
+    for (const variant of ['language', 'country'] as const) {
       const { questions } = generateSession({
         word, mode: 'qcm', selected: ALL, progress: [], now: NOW, size: 26, qcmVariant: variant, rng: seededRng(7),
       });

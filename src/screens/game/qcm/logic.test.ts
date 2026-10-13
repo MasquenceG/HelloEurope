@@ -27,6 +27,6 @@ describe('qcm logic', () => {
     expect(feedbackDetail(entry({ reads: null }))).toBe('Kaliméra');
   });
   it('promptText', () => {
-    expect(promptText('listen')).toMatch(/entends/);
+    expect(promptText('country')).toMatch(/pays/);
   });
 });

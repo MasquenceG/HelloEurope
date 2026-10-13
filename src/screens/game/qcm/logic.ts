@@ -29,7 +29,6 @@ export function promptText(variant: QcmVariant): string {
   switch (variant) {
     case 'language': return 'Dans quelle langue dit-on ce mot ?';
     case 'country': return 'Dans quel pays dit-on ce mot ?';
-    case 'listen': return 'Quel mot entends-tu ?';
   }
 }
 

@@ -6,7 +6,7 @@ import { buildTiles, normalizeAnswer, splitSyllables, type Tile } from './match'
 import { shuffle, type Rng } from './random';
 import type { WriteDifficulty } from './store';
 
-export type QcmVariant = 'language' | 'country' | 'listen';
+export type QcmVariant = 'language' | 'country';
 
 export interface Choice {
   country: CountryCode;
@@ -101,10 +101,9 @@ function pickDistractors(
 
 const countryName = (e: WordEntry) => getCountry(e.country)?.nameFr ?? e.country;
 const langName = (e: WordEntry) => getCountry(e.country)?.langNameFr ?? e.lang;
-const termOf = (e: WordEntry) => e.term ?? '';
 
 function buildQcm(base: Base, variant: QcmVariant, pool: WordEntry[], selected: Set<CountryCode>, rng: Rng): Question {
-  const label = variant === 'language' ? langName : variant === 'country' ? countryName : termOf;
+  const label = variant === 'language' ? langName : countryName;
   const others = pickDistractors(base.entry, pool, selected, label, CHOICES - 1, rng);
   const choices = shuffle([base.entry, ...others], rng).map((e) => ({ country: e.country, label: label(e) }));
   return { ...base, mode: 'qcm', variant, choices, answer: base.country };
@@ -149,7 +148,7 @@ export function generateSession(opts: SessionOptions): Session {
         return { ...base, mode, difficulty, tiles };
       }
       case 'qcm': {
-        const variants: QcmVariant[] = ['language', 'country', 'listen'];
+        const variants: QcmVariant[] = ['language', 'country'];
         const variant = opts.qcmVariant ?? variants[Math.floor(rng() * variants.length)]!;
         return buildQcm(base, variant, playable, selected, rng);
       }

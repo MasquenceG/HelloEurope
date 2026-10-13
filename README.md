@@ -18,7 +18,8 @@ Périmètre : langues de l'espace Schengen. Modes de jeu : Apprendre, QCM, Écri
 ## TODO
 
 - [x] Choisir la direction UI-UX (F)
-- [ ] Fixer la liste des langues Schengen et répondre aux questions ouvertes de `docs/PLAN.md`
+- [x] Fixer la liste des langues Schengen (`docs/LANGUES.md`)
+- [ ] Rédiger les 4 mots dans les 26 langues et les faire relire (phase 0)
 - [ ] Langues qui ne se prêtent pas à une translittération lisible pour un francophone : à lister ici au fur et à mesure (à confirmer avec des locuteurs)
 - [ ] Format de données des mots (extensible)
 - [ ] Audio hors-ligne (enregistrements ou synthèse vocale du navigateur ?)

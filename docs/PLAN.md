@@ -6,7 +6,7 @@ Maquettes : direction **F** (carte plein écran + tiroir de jeu), avec 4 modes :
 
 | Sujet | Choix |
 |---|---|
-| Périmètre | Langues de l'espace Schengen (29 pays, ~25 langues, voir `docs/LANGUES.md` à créer en phase 0) |
+| Périmètre | Langues de l'espace Schengen (29 pays, 26 langues, voir `docs/LANGUES.md`) |
 | Architecture | 100 % frontend, aucune donnée serveur, tout en local sur le téléphone |
 | Stack | Vite + TypeScript + Preact, `vite-plugin-pwa` (Workbox) |
 | Stockage | IndexedDB (progression, réglages) via `idb` |
@@ -54,9 +54,14 @@ Chaque phase se termine par un état déployable.
 - **Polices** : à auto-héberger (pas de Google Fonts en ligne si on veut le hors-ligne dès la 1re visite).
 - **iOS** : stockage PWA parfois purgé après une longue inactivité, d'où l'export de la progression.
 
+## Décisions de périmètre (validées)
+
+- **Une langue par pays**, 29 pays Schengen, 26 langues distinctes (voir `docs/LANGUES.md`).
+- Belgique : néerlandais (flamand). Suisse : romanche. Luxembourg : luxembourgeois. Finlande : finnois. Norvège : norvégien bokmål.
+- Langue partagée (allemand : DE, AT, LI ; néerlandais : BE, NL) : « Trouve le pays » accepte tous les pays concernés.
+- La France est incluse pour la carte et le jeu « Trouve le pays » ; son mot (« Bonjour ») sert de repère.
+- Hébergement : GitHub Pages (hébergement statique gratuit, sans serveur à gérer).
+
 ## Questions ouvertes
 
-1. Langue partagée entre pays (allemand : DE, AT, LI, CH ; français : FR, BE, LU, CH) : en « Trouve le pays », accepter tous les pays où elle est officielle (proposé) ou n'interroger que sur des langues propres à un pays ?
-2. Suisse et Belgique : une entrée par langue officielle (allemand, français, italien, romanche, néerlandais) ou seulement les principales ?
-3. Les mots nationaux et régionaux vont-ils dans l'app (romanche, luxembourgeois) ? Proposé : oui, si une voix ou un clip existe.
-4. Nom de domaine ou simple URL GitHub Pages ?
+1. Audio du romanche, du luxembourgeois, du maltais et de l'islandais : à tester en phase 0 (voix du navigateur probablement absentes). Faut-il, à défaut de voix, afficher le mot sans audio plutôt que de bloquer sur un clip de mauvaise qualité ?

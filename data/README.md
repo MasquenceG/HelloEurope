@@ -15,4 +15,4 @@ Reste à la main (statut `auto` tant que non validé par un locuteur) :
 
 ## Termes d'usage courant (`overrides.json`)
 
-Le premier terme de Wiktionary est parfois correct mais pas celui qu'on dit au quotidien (ex. luxembourgeois : *Moien*, pas *gudden Dag*). `data/sources/overrides.json` impose le terme (mot → pays → terme), même absent de Wiktionary (`source: "manual"`). Ces choix restent à faire valider par un locuteur (`status` reste `auto`).
+Le premier terme de Wiktionary est parfois correct mais pas celui qu'on dit au quotidien (ex. luxembourgeois : *Moien*, pas *gudden Dag*). `data/sources/overrides.json` impose le terme (mot → pays → terme), même absent de Wiktionary (`source: "manual"`). Chaque terme imposé doit être confirmé par sa page Wiktionary (définition dans la langue visée) ; seule exception non sourcée : romanche « Per plaschair ». Ces choix restent à faire valider par un locuteur (`status` reste `auto`).

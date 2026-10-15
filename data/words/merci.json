@@ -145,12 +145,12 @@
   {
    "country": "LU",
    "lang": "lb",
-   "native": "Dankeschéin",
-   "term": "Dankeschéin",
+   "native": "Merci",
+   "term": "Merci",
    "reads": null,
    "accept": [],
    "status": "auto",
-   "source": "manual"
+   "source": "https://en.wiktionary.org/wiki/thank_you"
   },
   {
    "country": "MT",

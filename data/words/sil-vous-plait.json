@@ -235,12 +235,12 @@
   {
    "country": "SE",
    "lang": "sv",
-   "native": "Snälla",
-   "term": "Snälla",
+   "native": "Tack",
+   "term": "Tack",
    "reads": null,
    "accept": [],
    "status": "auto",
-   "source": "manual"
+   "source": "https://en.wiktionary.org/wiki/please"
   },
   {
    "country": "CZ",

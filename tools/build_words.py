@@ -5,7 +5,9 @@ Règle de choix (automatique, à relire) :
   1. pour chaque pays, on prend la première page source qui a un candidat
      (ordre de priorité de fetch_candidates.WORDS) ;
   2. on garde le premier terme de cette page, en écriture latine pour le croate ;
-  3. `data/sources/overrides.json` peut imposer un terme (clé mot -> pays -> terme).
+  3. `data/sources/overrides.json` impose un terme d'usage courant (clé mot -> pays -> terme),
+     même absent de Wiktionary (source « manual ») ; à faire valider par un locuteur.
+  4. la première lettre de chaque terme est mise en majuscule (début de phrase).
 Le champ `reads` (« se lit ») n'est PAS produit ici : il est rédigé puis relu à la main.
 Les entrées sont marquées status = "auto" tant qu'un locuteur ne les a pas validées.
 
@@ -37,7 +39,7 @@ NON_LATIN = {"bg", "el"}
 
 def strip_marks(term: str, lang: str) -> str:
     """Retire les accents toniques du Wiktionnaire (bg, hr), pas les lettres propres à la langue."""
-    if lang not in ("bg", "hr", "sh"):
+    if lang not in ("bg", "hr", "sh", "sl"):
         return term
     d = unicodedata.normalize("NFD", term)
     d = "".join(c for c in d if unicodedata.category(c) != "Mn" or c in "̆̌")  # garde й, č, š...
@@ -94,6 +96,10 @@ def pick(pages: list[dict], country: str, override: str | None):
     return None, None
 
 
+def cap(t: str | None) -> str | None:
+    return t[:1].upper() + t[1:] if t else t
+
+
 def main() -> int:
     candidates = json.loads((SRC / "candidates.json").read_text(encoding="utf-8"))
     ov_path = SRC / "overrides.json"
@@ -102,7 +108,10 @@ def main() -> int:
     for word_id, pages in candidates.items():
         entries = []
         for country, lang in LANG_OF.items():
-            item, page = pick(pages, country, overrides.get(word_id, {}).get(country))
+            override = overrides.get(word_id, {}).get(country)
+            item, page = pick(pages, country, override)
+            if override and (not item or clean(item["term"]) != override):
+                item, page = {"term": override}, {"source": "manual"}
             if not item:
                 entries.append({"country": country, "lang": lang, "term": None, "status": "missing"})
                 continue
@@ -114,6 +123,8 @@ def main() -> int:
             if lang in NON_LATIN:
                 entry["term"] = xlit(lang, raw) or None
                 time.sleep(1)
+            entry["term"] = cap(entry["term"])
+            entry["native"] = cap(entry["native"])
             entries.append(entry)
         doc = {"id": word_id, "fr": FR_LABEL[word_id], "entries": entries}
         (OUT / f"{word_id}.json").write_text(json.dumps(doc, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")

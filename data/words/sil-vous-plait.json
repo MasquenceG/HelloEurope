@@ -5,8 +5,8 @@
   {
    "country": "DE",
    "lang": "de",
-   "native": "bitte",
-   "term": "bitte",
+   "native": "Bitte",
+   "term": "Bitte",
    "reads": null,
    "accept": [],
    "status": "auto",
@@ -15,8 +15,8 @@
   {
    "country": "BG",
    "lang": "bg",
-   "native": "моля",
-   "term": "molja",
+   "native": "Моля",
+   "term": "Molja",
    "reads": null,
    "accept": [],
    "status": "auto",
@@ -25,8 +25,8 @@
   {
    "country": "HR",
    "lang": "hr",
-   "native": "molim",
-   "term": "molim",
+   "native": "Molim",
+   "term": "Molim",
    "reads": null,
    "accept": [],
    "status": "auto",
@@ -35,8 +35,8 @@
   {
    "country": "DK",
    "lang": "da",
-   "native": "vær så venlig",
-   "term": "vær så venlig",
+   "native": "Vær så venlig",
+   "term": "Vær så venlig",
    "reads": null,
    "accept": [],
    "status": "auto",
@@ -45,8 +45,8 @@
   {
    "country": "ES",
    "lang": "es",
-   "native": "por favor",
-   "term": "por favor",
+   "native": "Por favor",
+   "term": "Por favor",
    "reads": null,
    "accept": [],
    "status": "auto",
@@ -55,8 +55,8 @@
   {
    "country": "EE",
    "lang": "et",
-   "native": "palun",
-   "term": "palun",
+   "native": "Palun",
+   "term": "Palun",
    "reads": null,
    "accept": [],
    "status": "auto",
@@ -65,8 +65,8 @@
   {
    "country": "FI",
    "lang": "fi",
-   "native": "olkaa hyvä",
-   "term": "olkaa hyvä",
+   "native": "Olkaa hyvä",
+   "term": "Olkaa hyvä",
    "reads": null,
    "accept": [],
    "status": "auto",
@@ -75,8 +75,8 @@
   {
    "country": "FR",
    "lang": "fr",
-   "native": "s'il vous plaît",
-   "term": "s'il vous plaît",
+   "native": "S'il vous plaît",
+   "term": "S'il vous plaît",
    "reads": null,
    "accept": [],
    "status": "auto",
@@ -85,8 +85,8 @@
   {
    "country": "GR",
    "lang": "el",
-   "native": "παρακαλώ",
-   "term": "parakaló",
+   "native": "Παρακαλώ",
+   "term": "Parakaló",
    "reads": null,
    "accept": [],
    "status": "auto",
@@ -95,8 +95,8 @@
   {
    "country": "HU",
    "lang": "hu",
-   "native": "kérem",
-   "term": "kérem",
+   "native": "Kérem",
+   "term": "Kérem",
    "reads": null,
    "accept": [],
    "status": "auto",
@@ -105,18 +105,18 @@
   {
    "country": "IS",
    "lang": "is",
-   "native": "plís",
-   "term": "plís",
+   "native": "Gjörðu svo vel",
+   "term": "Gjörðu svo vel",
    "reads": null,
    "accept": [],
    "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/please"
+   "source": "manual"
   },
   {
    "country": "IT",
    "lang": "it",
-   "native": "per favore",
-   "term": "per favore",
+   "native": "Per favore",
+   "term": "Per favore",
    "reads": null,
    "accept": [],
    "status": "auto",
@@ -125,8 +125,8 @@
   {
    "country": "LV",
    "lang": "lv",
-   "native": "lūdzu",
-   "term": "lūdzu",
+   "native": "Lūdzu",
+   "term": "Lūdzu",
    "reads": null,
    "accept": [],
    "status": "auto",
@@ -135,8 +135,8 @@
   {
    "country": "LT",
    "lang": "lt",
-   "native": "prašau",
-   "term": "prašau",
+   "native": "Prašau",
+   "term": "Prašau",
    "reads": null,
    "accept": [],
    "status": "auto",
@@ -145,8 +145,8 @@
   {
    "country": "LU",
    "lang": "lb",
-   "native": "wann ech gelift",
-   "term": "wann ech gelift",
+   "native": "Wann ech gelift",
+   "term": "Wann ech gelift",
    "reads": null,
    "accept": [],
    "status": "auto",
@@ -155,8 +155,8 @@
   {
    "country": "MT",
    "lang": "mt",
-   "native": "jekk jogħġbok",
-   "term": "jekk jogħġbok",
+   "native": "Jekk jogħġbok",
+   "term": "Jekk jogħġbok",
    "reads": null,
    "accept": [],
    "status": "auto",
@@ -165,8 +165,8 @@
   {
    "country": "NO",
    "lang": "nb",
-   "native": "vær så snill",
-   "term": "vær så snill",
+   "native": "Vær så snill",
+   "term": "Vær så snill",
    "reads": null,
    "accept": [],
    "status": "auto",
@@ -175,8 +175,8 @@
   {
    "country": "NL",
    "lang": "nl",
-   "native": "alstublieft",
-   "term": "alstublieft",
+   "native": "Alstublieft",
+   "term": "Alstublieft",
    "reads": null,
    "accept": [],
    "status": "auto",
@@ -185,8 +185,8 @@
   {
    "country": "PL",
    "lang": "pl",
-   "native": "proszę",
-   "term": "proszę",
+   "native": "Proszę",
+   "term": "Proszę",
    "reads": null,
    "accept": [],
    "status": "auto",
@@ -195,8 +195,8 @@
   {
    "country": "PT",
    "lang": "pt",
-   "native": "por favor",
-   "term": "por favor",
+   "native": "Por favor",
+   "term": "Por favor",
    "reads": null,
    "accept": [],
    "status": "auto",
@@ -205,8 +205,8 @@
   {
    "country": "RO",
    "lang": "ro",
-   "native": "vă rog",
-   "term": "vă rog",
+   "native": "Vă rog",
+   "term": "Vă rog",
    "reads": null,
    "accept": [],
    "status": "auto",
@@ -215,8 +215,8 @@
   {
    "country": "SK",
    "lang": "sk",
-   "native": "prosím",
-   "term": "prosím",
+   "native": "Prosím",
+   "term": "Prosím",
    "reads": null,
    "accept": [],
    "status": "auto",
@@ -225,8 +225,8 @@
   {
    "country": "SI",
    "lang": "sl",
-   "native": "prosim",
-   "term": "prosim",
+   "native": "Prosim",
+   "term": "Prosim",
    "reads": null,
    "accept": [],
    "status": "auto",
@@ -235,18 +235,18 @@
   {
    "country": "SE",
    "lang": "sv",
-   "native": "tack",
-   "term": "tack",
+   "native": "Snälla",
+   "term": "Snälla",
    "reads": null,
    "accept": [],
    "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/please"
+   "source": "manual"
   },
   {
    "country": "CZ",
    "lang": "cs",
-   "native": "prosím",
-   "term": "prosím",
+   "native": "Prosím",
+   "term": "Prosím",
    "reads": null,
    "accept": [],
    "status": "auto",
@@ -255,8 +255,12 @@
   {
    "country": "CH",
    "lang": "rm",
-   "term": null,
-   "status": "missing"
+   "native": "Per plaschair",
+   "term": "Per plaschair",
+   "reads": null,
+   "accept": [],
+   "status": "auto",
+   "source": "manual"
   }
  ]
 }

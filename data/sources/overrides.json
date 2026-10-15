@@ -1,6 +1,15 @@
 {
+ "bonjour": {
+  "DE": "Guten Tag", "DK": "Hej", "EE": "Tere", "FI": "Hei", "IS": "Góðan daginn", "IT": "Buongiorno",
+  "LT": "Laba diena", "LU": "Moien", "MT": "Bonġu", "NL": "Hallo", "NO": "Hei", "SE": "Hej"
+ },
+ "merci": {
+  "LU": "Dankeschéin", "NL": "Bedankt"
+ },
+ "sil-vous-plait": {
+  "CH": "Per plaschair", "IS": "Gjörðu svo vel", "SE": "Snälla"
+ },
  "au-revoir": {
-  "FR": "au revoir",
-  "PL": "do widzenia"
+  "FR": "au revoir", "PL": "do widzenia", "LV": "Uz redzēšanos", "NO": "Ha det bra", "SE": "Hej då", "SK": "Dovidenia"
  }
 }

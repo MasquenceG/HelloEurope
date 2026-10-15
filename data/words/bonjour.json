@@ -5,18 +5,18 @@
   {
    "country": "DE",
    "lang": "de",
-   "native": "guten Tag",
-   "term": "guten Tag",
+   "native": "Guten Tag",
+   "term": "Guten Tag",
    "reads": null,
    "accept": [],
    "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/good_day"
+   "source": "manual"
   },
   {
    "country": "BG",
    "lang": "bg",
-   "native": "добър ден",
-   "term": "dobăr den",
+   "native": "Добър ден",
+   "term": "Dobăr den",
    "reads": null,
    "accept": [],
    "status": "auto",
@@ -25,8 +25,8 @@
   {
    "country": "HR",
    "lang": "hr",
-   "native": "dobar dan",
-   "term": "dobar dan",
+   "native": "Dobar dan",
+   "term": "Dobar dan",
    "reads": null,
    "accept": [],
    "status": "auto",
@@ -35,18 +35,18 @@
   {
    "country": "DK",
    "lang": "da",
-   "native": "goddag",
-   "term": "goddag",
+   "native": "Hej",
+   "term": "Hej",
    "reads": null,
    "accept": [],
    "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/good_day"
+   "source": "manual"
   },
   {
    "country": "ES",
    "lang": "es",
-   "native": "buenos días",
-   "term": "buenos días",
+   "native": "Buenos días",
+   "term": "Buenos días",
    "reads": null,
    "accept": [],
    "status": "auto",
@@ -55,28 +55,28 @@
   {
    "country": "EE",
    "lang": "et",
-   "native": "tere päevast",
-   "term": "tere päevast",
+   "native": "Tere",
+   "term": "Tere",
    "reads": null,
    "accept": [],
    "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/good_day"
+   "source": "manual"
   },
   {
    "country": "FI",
    "lang": "fi",
-   "native": "hyvää päivää",
-   "term": "hyvää päivää",
+   "native": "Hei",
+   "term": "Hei",
    "reads": null,
    "accept": [],
    "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/good_day"
+   "source": "manual"
   },
   {
    "country": "FR",
    "lang": "fr",
-   "native": "bonjour",
-   "term": "bonjour",
+   "native": "Bonjour",
+   "term": "Bonjour",
    "reads": null,
    "accept": [],
    "status": "auto",
@@ -85,8 +85,8 @@
   {
    "country": "GR",
    "lang": "el",
-   "native": "καλημέρα",
-   "term": "kaliméra",
+   "native": "Καλημέρα",
+   "term": "Kaliméra",
    "reads": null,
    "accept": [],
    "status": "auto",
@@ -95,8 +95,8 @@
   {
    "country": "HU",
    "lang": "hu",
-   "native": "jó napot",
-   "term": "jó napot",
+   "native": "Jó napot",
+   "term": "Jó napot",
    "reads": null,
    "accept": [],
    "status": "auto",
@@ -105,28 +105,28 @@
   {
    "country": "IS",
    "lang": "is",
-   "native": "góðan dag",
-   "term": "góðan dag",
+   "native": "Góðan daginn",
+   "term": "Góðan daginn",
    "reads": null,
    "accept": [],
    "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/good_day"
+   "source": "manual"
   },
   {
    "country": "IT",
    "lang": "it",
-   "native": "buon giorno",
-   "term": "buon giorno",
+   "native": "Buongiorno",
+   "term": "Buongiorno",
    "reads": null,
    "accept": [],
    "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/good_day"
+   "source": "manual"
   },
   {
    "country": "LV",
    "lang": "lv",
-   "native": "labdien",
-   "term": "labdien",
+   "native": "Labdien",
+   "term": "Labdien",
    "reads": null,
    "accept": [],
    "status": "auto",
@@ -135,58 +135,58 @@
   {
    "country": "LT",
    "lang": "lt",
-   "native": "labà dienà",
-   "term": "labà dienà",
+   "native": "Laba diena",
+   "term": "Laba diena",
    "reads": null,
    "accept": [],
    "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/good_day"
+   "source": "manual"
   },
   {
    "country": "LU",
    "lang": "lb",
-   "native": "gudden Dag",
-   "term": "gudden Dag",
+   "native": "Moien",
+   "term": "Moien",
    "reads": null,
    "accept": [],
    "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/good_day"
+   "source": "manual"
   },
   {
    "country": "MT",
    "lang": "mt",
-   "native": "il-ġurnata t-tajba",
-   "term": "il-ġurnata t-tajba",
+   "native": "Bonġu",
+   "term": "Bonġu",
    "reads": null,
    "accept": [],
    "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/good_day"
+   "source": "manual"
   },
   {
    "country": "NO",
    "lang": "nb",
-   "native": "god dag",
-   "term": "god dag",
+   "native": "Hei",
+   "term": "Hei",
    "reads": null,
    "accept": [],
    "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/good_day"
+   "source": "manual"
   },
   {
    "country": "NL",
    "lang": "nl",
-   "native": "goedendag",
-   "term": "goedendag",
+   "native": "Hallo",
+   "term": "Hallo",
    "reads": null,
    "accept": [],
    "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/good_day"
+   "source": "manual"
   },
   {
    "country": "PL",
    "lang": "pl",
-   "native": "dzień dobry",
-   "term": "dzień dobry",
+   "native": "Dzień dobry",
+   "term": "Dzień dobry",
    "reads": null,
    "accept": [],
    "status": "auto",
@@ -195,8 +195,8 @@
   {
    "country": "PT",
    "lang": "pt",
-   "native": "bom dia",
-   "term": "bom dia",
+   "native": "Bom dia",
+   "term": "Bom dia",
    "reads": null,
    "accept": [],
    "status": "auto",
@@ -205,8 +205,8 @@
   {
    "country": "RO",
    "lang": "ro",
-   "native": "bună ziua",
-   "term": "bună ziua",
+   "native": "Bună ziua",
+   "term": "Bună ziua",
    "reads": null,
    "accept": [],
    "status": "auto",
@@ -215,8 +215,8 @@
   {
    "country": "SK",
    "lang": "sk",
-   "native": "dobrý deň",
-   "term": "dobrý deň",
+   "native": "Dobrý deň",
+   "term": "Dobrý deň",
    "reads": null,
    "accept": [],
    "status": "auto",
@@ -225,8 +225,8 @@
   {
    "country": "SI",
    "lang": "sl",
-   "native": "dóber dán",
-   "term": "dóber dán",
+   "native": "Dober dan",
+   "term": "Dober dan",
    "reads": null,
    "accept": [],
    "status": "auto",
@@ -235,18 +235,18 @@
   {
    "country": "SE",
    "lang": "sv",
-   "native": "god dag",
-   "term": "god dag",
+   "native": "Hej",
+   "term": "Hej",
    "reads": null,
    "accept": [],
    "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/good_day"
+   "source": "manual"
   },
   {
    "country": "CZ",
    "lang": "cs",
-   "native": "dobrý den",
-   "term": "dobrý den",
+   "native": "Dobrý den",
+   "term": "Dobrý den",
    "reads": null,
    "accept": [],
    "status": "auto",
@@ -255,8 +255,8 @@
   {
    "country": "CH",
    "lang": "rm",
-   "native": "bun di",
-   "term": "bun di",
+   "native": "Bun di",
+   "term": "Bun di",
    "reads": null,
    "accept": [],
    "status": "auto",

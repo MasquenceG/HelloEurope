@@ -12,3 +12,7 @@ Reste à la main (statut `auto` tant que non validé par un locuteur) :
 - `reads` : le « se lit » à la française, à rédiger puis relire.
 - `accept` : graphies alternatives acceptées en mode Écrire.
 - Relecture du choix du terme (voir TODO du README).
+
+## Termes d'usage courant (`overrides.json`)
+
+Le premier terme de Wiktionary est parfois correct mais pas celui qu'on dit au quotidien (ex. luxembourgeois : *Moien*, pas *gudden Dag*). `data/sources/overrides.json` impose le terme (mot → pays → terme), même absent de Wiktionary (`source: "manual"`). Ces choix restent à faire valider par un locuteur (`status` reste `auto`).

@@ -52,6 +52,6 @@ export const entry = (lang: string, over: Partial<WordEntry> = {}): WordEntry =>
   term: 'Kaliméra',
   reads: null,
   accept: [],
-  status: 'auto',
+ 
   ...over,
 });

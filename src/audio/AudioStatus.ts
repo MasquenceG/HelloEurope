@@ -29,9 +29,9 @@ export async function buildAudioReport(files: readonly WordFile[]): Promise<Audi
   const byLang = new Map<string, { country: CountryCode; items: { wordId: string; country: CountryCode }[] }>();
   for (const f of files) {
     for (const e of f.entries) {
-      if (!(e.native ?? e.term)) continue;
+      // La voix dépend de la langue seule : on liste aussi les langues sans mot saisi.
       const g = byLang.get(e.lang) ?? { country: e.country, items: [] };
-      g.items.push({ wordId: f.id, country: e.country });
+      if (e.native || e.term) g.items.push({ wordId: f.id, country: e.country });
       byLang.set(e.lang, g);
     }
   }

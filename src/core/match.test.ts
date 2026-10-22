@@ -5,7 +5,7 @@ import { seededRng } from './random';
 
 const entry: WordEntry = {
   country: 'GR', lang: 'el', native: 'Καλημέρα', term: 'Kaliméra', reads: 'ka-li-mé-ra',
-  accept: ['kalimera!'], status: 'reviewed',
+  accept: ['kalimera!'],
 };
 
 describe('match', () => {

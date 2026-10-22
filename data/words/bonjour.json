@@ -1,266 +1,32 @@
 {
- "id": "bonjour",
- "fr": "Bonjour",
- "entries": [
-  {
-   "country": "DE",
-   "lang": "de",
-   "native": "Guten Tag",
-   "term": "Guten Tag",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "manual"
-  },
-  {
-   "country": "BG",
-   "lang": "bg",
-   "native": "Добър ден",
-   "term": "Dobăr den",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/good_day"
-  },
-  {
-   "country": "HR",
-   "lang": "hr",
-   "native": "Dobar dan",
-   "term": "Dobar dan",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/good_day"
-  },
-  {
-   "country": "DK",
-   "lang": "da",
-   "native": "Hej",
-   "term": "Hej",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "manual"
-  },
-  {
-   "country": "ES",
-   "lang": "es",
-   "native": "Buenos días",
-   "term": "Buenos días",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/good_day"
-  },
-  {
-   "country": "EE",
-   "lang": "et",
-   "native": "Tere",
-   "term": "Tere",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "manual"
-  },
-  {
-   "country": "FI",
-   "lang": "fi",
-   "native": "Hei",
-   "term": "Hei",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "manual"
-  },
-  {
-   "country": "FR",
-   "lang": "fr",
-   "native": "Bonjour",
-   "term": "Bonjour",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/good_day"
-  },
-  {
-   "country": "GR",
-   "lang": "el",
-   "native": "Καλημέρα",
-   "term": "Kaliméra",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/good_day"
-  },
-  {
-   "country": "HU",
-   "lang": "hu",
-   "native": "Jó napot",
-   "term": "Jó napot",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/good_day"
-  },
-  {
-   "country": "IS",
-   "lang": "is",
-   "native": "Góðan daginn",
-   "term": "Góðan daginn",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "manual"
-  },
-  {
-   "country": "IT",
-   "lang": "it",
-   "native": "Buongiorno",
-   "term": "Buongiorno",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "manual"
-  },
-  {
-   "country": "LV",
-   "lang": "lv",
-   "native": "Labdien",
-   "term": "Labdien",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/good_day"
-  },
-  {
-   "country": "LT",
-   "lang": "lt",
-   "native": "Laba diena",
-   "term": "Laba diena",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "manual"
-  },
-  {
-   "country": "LU",
-   "lang": "lb",
-   "native": "Moien",
-   "term": "Moien",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "manual"
-  },
-  {
-   "country": "MT",
-   "lang": "mt",
-   "native": "Bonġu",
-   "term": "Bonġu",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "manual"
-  },
-  {
-   "country": "NO",
-   "lang": "nb",
-   "native": "Hei",
-   "term": "Hei",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "manual"
-  },
-  {
-   "country": "NL",
-   "lang": "nl",
-   "native": "Hallo",
-   "term": "Hallo",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "manual"
-  },
-  {
-   "country": "PL",
-   "lang": "pl",
-   "native": "Dzień dobry",
-   "term": "Dzień dobry",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/good_day"
-  },
-  {
-   "country": "PT",
-   "lang": "pt",
-   "native": "Bom dia",
-   "term": "Bom dia",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/good_day"
-  },
-  {
-   "country": "RO",
-   "lang": "ro",
-   "native": "Bună ziua",
-   "term": "Bună ziua",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/good_day"
-  },
-  {
-   "country": "SK",
-   "lang": "sk",
-   "native": "Dobrý deň",
-   "term": "Dobrý deň",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/good_day"
-  },
-  {
-   "country": "SI",
-   "lang": "sl",
-   "native": "Dober dan",
-   "term": "Dober dan",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/good_day"
-  },
-  {
-   "country": "SE",
-   "lang": "sv",
-   "native": "Hej",
-   "term": "Hej",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "manual"
-  },
-  {
-   "country": "CZ",
-   "lang": "cs",
-   "native": "Dobrý den",
-   "term": "Dobrý den",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/good_day"
-  },
-  {
-   "country": "CH",
-   "lang": "rm",
-   "native": "Bun di",
-   "term": "Bun di",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/good_morning"
-  }
- ]
+  "id": "bonjour",
+  "fr": "Bonjour",
+  "entries": [
+    {"country": "DE", "lang": "de", "term": "", "reads": "", "accept": []},
+    {"country": "BG", "lang": "bg", "native": "", "term": "", "reads": "", "accept": []},
+    {"country": "HR", "lang": "hr", "term": "", "reads": "", "accept": []},
+    {"country": "DK", "lang": "da", "term": "", "reads": "", "accept": []},
+    {"country": "ES", "lang": "es", "term": "", "reads": "", "accept": []},
+    {"country": "EE", "lang": "et", "term": "", "reads": "", "accept": []},
+    {"country": "FI", "lang": "fi", "term": "", "reads": "", "accept": []},
+    {"country": "FR", "lang": "fr", "term": "", "reads": "", "accept": []},
+    {"country": "GR", "lang": "el", "native": "", "term": "", "reads": "", "accept": []},
+    {"country": "HU", "lang": "hu", "term": "", "reads": "", "accept": []},
+    {"country": "IS", "lang": "is", "term": "", "reads": "", "accept": []},
+    {"country": "IT", "lang": "it", "term": "", "reads": "", "accept": []},
+    {"country": "LV", "lang": "lv", "term": "", "reads": "", "accept": []},
+    {"country": "LT", "lang": "lt", "term": "", "reads": "", "accept": []},
+    {"country": "LU", "lang": "lb", "term": "", "reads": "", "accept": []},
+    {"country": "MT", "lang": "mt", "term": "", "reads": "", "accept": []},
+    {"country": "NO", "lang": "nb", "term": "", "reads": "", "accept": []},
+    {"country": "NL", "lang": "nl", "term": "", "reads": "", "accept": []},
+    {"country": "PL", "lang": "pl", "term": "", "reads": "", "accept": []},
+    {"country": "PT", "lang": "pt", "term": "", "reads": "", "accept": []},
+    {"country": "RO", "lang": "ro", "term": "", "reads": "", "accept": []},
+    {"country": "SK", "lang": "sk", "term": "", "reads": "", "accept": []},
+    {"country": "SI", "lang": "sl", "term": "", "reads": "", "accept": []},
+    {"country": "SE", "lang": "sv", "term": "", "reads": "", "accept": []},
+    {"country": "CZ", "lang": "cs", "term": "", "reads": "", "accept": []},
+    {"country": "CH", "lang": "rm", "term": "", "reads": "", "accept": []}
+  ]
 }

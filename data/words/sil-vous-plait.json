@@ -1,266 +1,32 @@
 {
- "id": "sil-vous-plait",
- "fr": "S'il vous plaît",
- "entries": [
-  {
-   "country": "DE",
-   "lang": "de",
-   "native": "Bitte",
-   "term": "Bitte",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/please"
-  },
-  {
-   "country": "BG",
-   "lang": "bg",
-   "native": "Моля",
-   "term": "Molja",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/please"
-  },
-  {
-   "country": "HR",
-   "lang": "hr",
-   "native": "Molim",
-   "term": "Molim",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/please"
-  },
-  {
-   "country": "DK",
-   "lang": "da",
-   "native": "Vær så venlig",
-   "term": "Vær så venlig",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/please"
-  },
-  {
-   "country": "ES",
-   "lang": "es",
-   "native": "Por favor",
-   "term": "Por favor",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/please"
-  },
-  {
-   "country": "EE",
-   "lang": "et",
-   "native": "Palun",
-   "term": "Palun",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/please"
-  },
-  {
-   "country": "FI",
-   "lang": "fi",
-   "native": "Olkaa hyvä",
-   "term": "Olkaa hyvä",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/please"
-  },
-  {
-   "country": "FR",
-   "lang": "fr",
-   "native": "S'il vous plaît",
-   "term": "S'il vous plaît",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/please"
-  },
-  {
-   "country": "GR",
-   "lang": "el",
-   "native": "Παρακαλώ",
-   "term": "Parakaló",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/please"
-  },
-  {
-   "country": "HU",
-   "lang": "hu",
-   "native": "Kérem",
-   "term": "Kérem",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/please"
-  },
-  {
-   "country": "IS",
-   "lang": "is",
-   "native": "Gjörðu svo vel",
-   "term": "Gjörðu svo vel",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "manual"
-  },
-  {
-   "country": "IT",
-   "lang": "it",
-   "native": "Per favore",
-   "term": "Per favore",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/please"
-  },
-  {
-   "country": "LV",
-   "lang": "lv",
-   "native": "Lūdzu",
-   "term": "Lūdzu",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/please"
-  },
-  {
-   "country": "LT",
-   "lang": "lt",
-   "native": "Prašau",
-   "term": "Prašau",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/please"
-  },
-  {
-   "country": "LU",
-   "lang": "lb",
-   "native": "Wann ech gelift",
-   "term": "Wann ech gelift",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/please"
-  },
-  {
-   "country": "MT",
-   "lang": "mt",
-   "native": "Jekk jogħġbok",
-   "term": "Jekk jogħġbok",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/please"
-  },
-  {
-   "country": "NO",
-   "lang": "nb",
-   "native": "Vær så snill",
-   "term": "Vær så snill",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/please"
-  },
-  {
-   "country": "NL",
-   "lang": "nl",
-   "native": "Alstublieft",
-   "term": "Alstublieft",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/please"
-  },
-  {
-   "country": "PL",
-   "lang": "pl",
-   "native": "Proszę",
-   "term": "Proszę",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/please"
-  },
-  {
-   "country": "PT",
-   "lang": "pt",
-   "native": "Por favor",
-   "term": "Por favor",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/please"
-  },
-  {
-   "country": "RO",
-   "lang": "ro",
-   "native": "Vă rog",
-   "term": "Vă rog",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/please"
-  },
-  {
-   "country": "SK",
-   "lang": "sk",
-   "native": "Prosím",
-   "term": "Prosím",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/please"
-  },
-  {
-   "country": "SI",
-   "lang": "sl",
-   "native": "Prosim",
-   "term": "Prosim",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/please"
-  },
-  {
-   "country": "SE",
-   "lang": "sv",
-   "native": "Tack",
-   "term": "Tack",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/please"
-  },
-  {
-   "country": "CZ",
-   "lang": "cs",
-   "native": "Prosím",
-   "term": "Prosím",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/please"
-  },
-  {
-   "country": "CH",
-   "lang": "rm",
-   "native": "Per plaschair",
-   "term": "Per plaschair",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "manual"
-  }
- ]
+  "id": "sil-vous-plait",
+  "fr": "S'il vous plaît",
+  "entries": [
+    {"country": "DE", "lang": "de", "term": "", "reads": "", "accept": []},
+    {"country": "BG", "lang": "bg", "native": "", "term": "", "reads": "", "accept": []},
+    {"country": "HR", "lang": "hr", "term": "", "reads": "", "accept": []},
+    {"country": "DK", "lang": "da", "term": "", "reads": "", "accept": []},
+    {"country": "ES", "lang": "es", "term": "", "reads": "", "accept": []},
+    {"country": "EE", "lang": "et", "term": "", "reads": "", "accept": []},
+    {"country": "FI", "lang": "fi", "term": "", "reads": "", "accept": []},
+    {"country": "FR", "lang": "fr", "term": "", "reads": "", "accept": []},
+    {"country": "GR", "lang": "el", "native": "", "term": "", "reads": "", "accept": []},
+    {"country": "HU", "lang": "hu", "term": "", "reads": "", "accept": []},
+    {"country": "IS", "lang": "is", "term": "", "reads": "", "accept": []},
+    {"country": "IT", "lang": "it", "term": "", "reads": "", "accept": []},
+    {"country": "LV", "lang": "lv", "term": "", "reads": "", "accept": []},
+    {"country": "LT", "lang": "lt", "term": "", "reads": "", "accept": []},
+    {"country": "LU", "lang": "lb", "term": "", "reads": "", "accept": []},
+    {"country": "MT", "lang": "mt", "term": "", "reads": "", "accept": []},
+    {"country": "NO", "lang": "nb", "term": "", "reads": "", "accept": []},
+    {"country": "NL", "lang": "nl", "term": "", "reads": "", "accept": []},
+    {"country": "PL", "lang": "pl", "term": "", "reads": "", "accept": []},
+    {"country": "PT", "lang": "pt", "term": "", "reads": "", "accept": []},
+    {"country": "RO", "lang": "ro", "term": "", "reads": "", "accept": []},
+    {"country": "SK", "lang": "sk", "term": "", "reads": "", "accept": []},
+    {"country": "SI", "lang": "sl", "term": "", "reads": "", "accept": []},
+    {"country": "SE", "lang": "sv", "term": "", "reads": "", "accept": []},
+    {"country": "CZ", "lang": "cs", "term": "", "reads": "", "accept": []},
+    {"country": "CH", "lang": "rm", "term": "", "reads": "", "accept": []}
+  ]
 }

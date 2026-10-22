@@ -11,7 +11,7 @@ const NOW = 1_700_000_000_000;
 function makeWord(withReads: (c: CountryCode) => string | null): WordFile {
   const entries: WordEntry[] = COUNTRIES.map((c, i) => ({
     country: c.code, lang: c.lang, term: i === 3 ? 'same' : i === 4 ? 'same' : `mot${i}`,
-    reads: withReads(c.code), accept: [], status: 'auto',
+    reads: withReads(c.code), accept: [],
   }));
   return { id: 'test', fr: 'Test', entries };
 }
@@ -22,7 +22,7 @@ describe('data', () => {
   it('charge les mots depuis data/words', () => {
     expect(listWords().map((w) => w.id)).toEqual(['bonjour', 'merci', 'sil-vous-plait', 'au-revoir']);
     expect(getWord('merci')?.entries.length).toBe(26);
-    expect(entriesFor('sil-vous-plait').every((e) => e.term)).toBe(true);
+    expect(entriesFor('sil-vous-plait').every((e) => e.term)).toBe(true); // seulement les mots saisis
   });
 });
 

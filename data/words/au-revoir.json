@@ -1,266 +1,32 @@
 {
- "id": "au-revoir",
- "fr": "Au revoir",
- "entries": [
-  {
-   "country": "DE",
-   "lang": "de",
-   "native": "Auf Wiedersehen",
-   "term": "Auf Wiedersehen",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/goodbye"
-  },
-  {
-   "country": "BG",
-   "lang": "bg",
-   "native": "Довиждане",
-   "term": "Doviždane",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/goodbye"
-  },
-  {
-   "country": "HR",
-   "lang": "hr",
-   "native": "Do viđenja",
-   "term": "Do viđenja",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/goodbye"
-  },
-  {
-   "country": "DK",
-   "lang": "da",
-   "native": "Farvel",
-   "term": "Farvel",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/goodbye"
-  },
-  {
-   "country": "ES",
-   "lang": "es",
-   "native": "Adiós",
-   "term": "Adiós",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/goodbye"
-  },
-  {
-   "country": "EE",
-   "lang": "et",
-   "native": "Head aega",
-   "term": "Head aega",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/goodbye"
-  },
-  {
-   "country": "FI",
-   "lang": "fi",
-   "native": "Näkemiin",
-   "term": "Näkemiin",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/goodbye"
-  },
-  {
-   "country": "FR",
-   "lang": "fr",
-   "native": "Au revoir",
-   "term": "Au revoir",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/goodbye"
-  },
-  {
-   "country": "GR",
-   "lang": "el",
-   "native": "Αντίο",
-   "term": "Antío",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/goodbye"
-  },
-  {
-   "country": "HU",
-   "lang": "hu",
-   "native": "Viszlát",
-   "term": "Viszlát",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/goodbye"
-  },
-  {
-   "country": "IS",
-   "lang": "is",
-   "native": "Bless",
-   "term": "Bless",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/goodbye"
-  },
-  {
-   "country": "IT",
-   "lang": "it",
-   "native": "Arrivederci",
-   "term": "Arrivederci",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/goodbye"
-  },
-  {
-   "country": "LV",
-   "lang": "lv",
-   "native": "Uz redzēšanos",
-   "term": "Uz redzēšanos",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "manual"
-  },
-  {
-   "country": "LT",
-   "lang": "lt",
-   "native": "Viso gero",
-   "term": "Viso gero",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/goodbye"
-  },
-  {
-   "country": "LU",
-   "lang": "lb",
-   "native": "Äddi",
-   "term": "Äddi",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/goodbye"
-  },
-  {
-   "country": "MT",
-   "lang": "mt",
-   "native": "Ċaw",
-   "term": "Ċaw",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/goodbye"
-  },
-  {
-   "country": "NO",
-   "lang": "nb",
-   "native": "Ha det bra",
-   "term": "Ha det bra",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "manual"
-  },
-  {
-   "country": "NL",
-   "lang": "nl",
-   "native": "Tot ziens",
-   "term": "Tot ziens",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/goodbye"
-  },
-  {
-   "country": "PL",
-   "lang": "pl",
-   "native": "Do widzenia",
-   "term": "Do widzenia",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/goodbye"
-  },
-  {
-   "country": "PT",
-   "lang": "pt",
-   "native": "Adeus",
-   "term": "Adeus",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/goodbye"
-  },
-  {
-   "country": "RO",
-   "lang": "ro",
-   "native": "La revedere",
-   "term": "La revedere",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/goodbye"
-  },
-  {
-   "country": "SK",
-   "lang": "sk",
-   "native": "Dovidenia",
-   "term": "Dovidenia",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "manual"
-  },
-  {
-   "country": "SI",
-   "lang": "sl",
-   "native": "Adijo",
-   "term": "Adijo",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/goodbye"
-  },
-  {
-   "country": "SE",
-   "lang": "sv",
-   "native": "Hej då",
-   "term": "Hej då",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "manual"
-  },
-  {
-   "country": "CZ",
-   "lang": "cs",
-   "native": "Na shledanou",
-   "term": "Na shledanou",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/goodbye"
-  },
-  {
-   "country": "CH",
-   "lang": "rm",
-   "native": "A revair",
-   "term": "A revair",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/goodbye"
-  }
- ]
+  "id": "au-revoir",
+  "fr": "Au revoir",
+  "entries": [
+    {"country": "DE", "lang": "de", "term": "", "reads": "", "accept": []},
+    {"country": "BG", "lang": "bg", "native": "", "term": "", "reads": "", "accept": []},
+    {"country": "HR", "lang": "hr", "term": "", "reads": "", "accept": []},
+    {"country": "DK", "lang": "da", "term": "", "reads": "", "accept": []},
+    {"country": "ES", "lang": "es", "term": "", "reads": "", "accept": []},
+    {"country": "EE", "lang": "et", "term": "", "reads": "", "accept": []},
+    {"country": "FI", "lang": "fi", "term": "", "reads": "", "accept": []},
+    {"country": "FR", "lang": "fr", "term": "", "reads": "", "accept": []},
+    {"country": "GR", "lang": "el", "native": "", "term": "", "reads": "", "accept": []},
+    {"country": "HU", "lang": "hu", "term": "", "reads": "", "accept": []},
+    {"country": "IS", "lang": "is", "term": "", "reads": "", "accept": []},
+    {"country": "IT", "lang": "it", "term": "", "reads": "", "accept": []},
+    {"country": "LV", "lang": "lv", "term": "", "reads": "", "accept": []},
+    {"country": "LT", "lang": "lt", "term": "", "reads": "", "accept": []},
+    {"country": "LU", "lang": "lb", "term": "", "reads": "", "accept": []},
+    {"country": "MT", "lang": "mt", "term": "", "reads": "", "accept": []},
+    {"country": "NO", "lang": "nb", "term": "", "reads": "", "accept": []},
+    {"country": "NL", "lang": "nl", "term": "", "reads": "", "accept": []},
+    {"country": "PL", "lang": "pl", "term": "", "reads": "", "accept": []},
+    {"country": "PT", "lang": "pt", "term": "", "reads": "", "accept": []},
+    {"country": "RO", "lang": "ro", "term": "", "reads": "", "accept": []},
+    {"country": "SK", "lang": "sk", "term": "", "reads": "", "accept": []},
+    {"country": "SI", "lang": "sl", "term": "", "reads": "", "accept": []},
+    {"country": "SE", "lang": "sv", "term": "", "reads": "", "accept": []},
+    {"country": "CZ", "lang": "cs", "term": "", "reads": "", "accept": []},
+    {"country": "CH", "lang": "rm", "term": "", "reads": "", "accept": []}
+  ]
 }

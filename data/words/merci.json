@@ -1,266 +1,32 @@
 {
- "id": "merci",
- "fr": "Merci",
- "entries": [
-  {
-   "country": "DE",
-   "lang": "de",
-   "native": "Danke",
-   "term": "Danke",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/thank_you"
-  },
-  {
-   "country": "BG",
-   "lang": "bg",
-   "native": "Благодаря",
-   "term": "Blagodarja",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/thank_you"
-  },
-  {
-   "country": "HR",
-   "lang": "hr",
-   "native": "Hvala",
-   "term": "Hvala",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/thank_you"
-  },
-  {
-   "country": "DK",
-   "lang": "da",
-   "native": "Tak",
-   "term": "Tak",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/thank_you"
-  },
-  {
-   "country": "ES",
-   "lang": "es",
-   "native": "Gracias",
-   "term": "Gracias",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/thank_you"
-  },
-  {
-   "country": "EE",
-   "lang": "et",
-   "native": "Aitäh",
-   "term": "Aitäh",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/thank_you"
-  },
-  {
-   "country": "FI",
-   "lang": "fi",
-   "native": "Kiitos",
-   "term": "Kiitos",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/thank_you"
-  },
-  {
-   "country": "FR",
-   "lang": "fr",
-   "native": "Merci",
-   "term": "Merci",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/thank_you"
-  },
-  {
-   "country": "GR",
-   "lang": "el",
-   "native": "Ευχαριστώ",
-   "term": "Efcharistó",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/thank_you"
-  },
-  {
-   "country": "HU",
-   "lang": "hu",
-   "native": "Köszönöm",
-   "term": "Köszönöm",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/thank_you"
-  },
-  {
-   "country": "IS",
-   "lang": "is",
-   "native": "Takk",
-   "term": "Takk",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/thank_you"
-  },
-  {
-   "country": "IT",
-   "lang": "it",
-   "native": "Grazie",
-   "term": "Grazie",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/thank_you"
-  },
-  {
-   "country": "LV",
-   "lang": "lv",
-   "native": "Paldies",
-   "term": "Paldies",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/thank_you"
-  },
-  {
-   "country": "LT",
-   "lang": "lt",
-   "native": "Ačiū",
-   "term": "Ačiū",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/thank_you"
-  },
-  {
-   "country": "LU",
-   "lang": "lb",
-   "native": "Merci",
-   "term": "Merci",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/thank_you"
-  },
-  {
-   "country": "MT",
-   "lang": "mt",
-   "native": "Grazzi",
-   "term": "Grazzi",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/thank_you"
-  },
-  {
-   "country": "NO",
-   "lang": "nb",
-   "native": "Takk",
-   "term": "Takk",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/thank_you"
-  },
-  {
-   "country": "NL",
-   "lang": "nl",
-   "native": "Bedankt",
-   "term": "Bedankt",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "manual"
-  },
-  {
-   "country": "PL",
-   "lang": "pl",
-   "native": "Dziękuję",
-   "term": "Dziękuję",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/thank_you"
-  },
-  {
-   "country": "PT",
-   "lang": "pt",
-   "native": "Obrigado",
-   "term": "Obrigado",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/thank_you"
-  },
-  {
-   "country": "RO",
-   "lang": "ro",
-   "native": "Mulțumesc",
-   "term": "Mulțumesc",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/thank_you"
-  },
-  {
-   "country": "SK",
-   "lang": "sk",
-   "native": "Ďakujem",
-   "term": "Ďakujem",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/thank_you"
-  },
-  {
-   "country": "SI",
-   "lang": "sl",
-   "native": "Hvala",
-   "term": "Hvala",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/thank_you"
-  },
-  {
-   "country": "SE",
-   "lang": "sv",
-   "native": "Tack",
-   "term": "Tack",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/thank_you"
-  },
-  {
-   "country": "CZ",
-   "lang": "cs",
-   "native": "Děkuji",
-   "term": "Děkuji",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/thank_you"
-  },
-  {
-   "country": "CH",
-   "lang": "rm",
-   "native": "Engraziel fetg",
-   "term": "Engraziel fetg",
-   "reads": null,
-   "accept": [],
-   "status": "auto",
-   "source": "https://en.wiktionary.org/wiki/thank_you"
-  }
- ]
+  "id": "merci",
+  "fr": "Merci",
+  "entries": [
+    {"country": "DE", "lang": "de", "term": "", "reads": "", "accept": []},
+    {"country": "BG", "lang": "bg", "native": "", "term": "", "reads": "", "accept": []},
+    {"country": "HR", "lang": "hr", "term": "", "reads": "", "accept": []},
+    {"country": "DK", "lang": "da", "term": "", "reads": "", "accept": []},
+    {"country": "ES", "lang": "es", "term": "", "reads": "", "accept": []},
+    {"country": "EE", "lang": "et", "term": "", "reads": "", "accept": []},
+    {"country": "FI", "lang": "fi", "term": "", "reads": "", "accept": []},
+    {"country": "FR", "lang": "fr", "term": "", "reads": "", "accept": []},
+    {"country": "GR", "lang": "el", "native": "", "term": "", "reads": "", "accept": []},
+    {"country": "HU", "lang": "hu", "term": "", "reads": "", "accept": []},
+    {"country": "IS", "lang": "is", "term": "", "reads": "", "accept": []},
+    {"country": "IT", "lang": "it", "term": "", "reads": "", "accept": []},
+    {"country": "LV", "lang": "lv", "term": "", "reads": "", "accept": []},
+    {"country": "LT", "lang": "lt", "term": "", "reads": "", "accept": []},
+    {"country": "LU", "lang": "lb", "term": "", "reads": "", "accept": []},
+    {"country": "MT", "lang": "mt", "term": "", "reads": "", "accept": []},
+    {"country": "NO", "lang": "nb", "term": "", "reads": "", "accept": []},
+    {"country": "NL", "lang": "nl", "term": "", "reads": "", "accept": []},
+    {"country": "PL", "lang": "pl", "term": "", "reads": "", "accept": []},
+    {"country": "PT", "lang": "pt", "term": "", "reads": "", "accept": []},
+    {"country": "RO", "lang": "ro", "term": "", "reads": "", "accept": []},
+    {"country": "SK", "lang": "sk", "term": "", "reads": "", "accept": []},
+    {"country": "SI", "lang": "sl", "term": "", "reads": "", "accept": []},
+    {"country": "SE", "lang": "sv", "term": "", "reads": "", "accept": []},
+    {"country": "CZ", "lang": "cs", "term": "", "reads": "", "accept": []},
+    {"country": "CH", "lang": "rm", "term": "", "reads": "", "accept": []}
+  ]
 }

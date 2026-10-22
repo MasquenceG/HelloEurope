@@ -1,18 +1,17 @@
 # Données des mots
 
-Source : **Wiktionnaire anglais** (https://en.wiktionary.org), tables de traduction des pages *good day*, *good morning*, *hello*, *thank you*, *please* et *goodbye*. Texte sous licence CC BY-SA 4.0 : l'attribution doit figurer dans l'app (écran « À propos »).
+Un fichier par mot dans `data/words/` (`bonjour.json`, `merci.json`…), saisi à la main. Tout fichier ajouté ici apparaît dans l'app sans changer le code.
 
-Pipeline :
+```json
+{"country": "GR", "lang": "el", "native": "Καλημέρα", "term": "Kaliméra", "reads": "ka-li-mé-ra", "accept": ["kalimera"]}
+```
 
-1. `python3 tools/fetch_candidates.py` → `data/sources/candidates.json` (candidats bruts, avec l'URL de la page source).
-2. `python3 tools/build_words.py` → `data/words/*.json` (un terme par pays). Choix automatique : premier terme du premier sens retenu ; `data/sources/overrides.json` impose un autre terme. Grec et bulgare : translittération par le module `xlit` du Wiktionnaire (cache dans `data/sources/xlit-cache.json`).
+| Champ | Rôle |
+|---|---|
+| `country`, `lang` | Pays et langue (ne pas modifier). |
+| `term` | Le mot en alphabet latin, tel qu'affiché. Vide = pays ignoré dans les jeux. |
+| `native` | Écriture d'origine (grec, bulgare seulement). Sert à la voix du navigateur. |
+| `reads` | « Se lit » à la française, syllabes séparées par des tirets (`ka-li-mé-ra`). Nécessaire au mode Écrire. |
+| `accept` | Autres graphies acceptées en mode Écrire (facultatif). |
 
-Reste à la main (statut `auto` tant que non validé par un locuteur) :
-
-- `reads` : le « se lit » à la française, à rédiger puis relire.
-- `accept` : graphies alternatives acceptées en mode Écrire.
-- Relecture du choix du terme (voir TODO du README).
-
-## Termes d'usage courant (`overrides.json`)
-
-Le premier terme de Wiktionary est parfois correct mais pas celui qu'on dit au quotidien (ex. luxembourgeois : *Moien*, pas *gudden Dag*). `data/sources/overrides.json` impose le terme (mot → pays → terme), même absent de Wiktionary (`source: "manual"`). Chaque terme imposé doit être confirmé par sa page Wiktionary (définition dans la langue visée) ; seule exception non sourcée : romanche « Per plaschair ». Ces choix restent à faire valider par un locuteur (`status` reste `auto`).
+Après modification : `npm test`, puis livrer sur `main` (le déploiement part tout seul).

@@ -15,8 +15,10 @@ function normalize(file: WordFile): WordFile {
     // Champs optionnels dans les JSON : on garantit le contrat des types.
     entries: file.entries.map((e) => ({
       ...e,
-      term: e.term ?? null,
-      reads: e.reads ?? null,
+      // Chaîne vide = pas encore saisi.
+      native: e.native || undefined,
+      term: e.term || null,
+      reads: e.reads || null,
       accept: e.accept ?? [],
     })),
   };

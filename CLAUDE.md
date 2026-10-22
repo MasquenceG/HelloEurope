@@ -6,11 +6,11 @@ Projet : **Hello Europe**, PWA mobile (dark mode first) pour apprendre quelques 
 
 App fonctionnelle (Vite + Preact 11 + TypeScript strict, PWA hors-ligne). Commandes : `npm run dev`, `npm run typecheck`, `npm test` (Vitest), `npm run build`, `npm run test:e2e` (hors-ligne, Chromium via playwright-core).
 
-Structure : `src/core` (Leitner, store IndexedDB, réponses, sessions), `src/data` (pays, mots), `src/map` (carte SVG générée par `tools/build_map.mjs`), `src/audio` (voix locale + clips), `src/pwa`, `src/app` (router, hooks), `src/screens` (Home, Countries, About, game/*), `src/ui` (composants partagés). Données : `data/words/*.json` (voir `data/README.md`, pipeline dans `tools/`).
+Structure : `src/core` (Leitner, store IndexedDB, réponses, sessions), `src/data` (pays, mots), `src/map` (carte SVG générée par `tools/build_map.mjs`), `src/audio` (voix locale + clips), `src/pwa`, `src/app` (router, hooks), `src/screens` (Home, Countries, About, game/*), `src/ui` (composants partagés). Données : `data/words/*.json` (saisies à la main par l'utilisateur, voir `data/README.md` ; ne pas inventer ni modifier de traduction sans demande explicite).
 
 Mise à jour PWA : la page À propos a un bouton « Forcer la mise à jour » (`forceUpdate()` dans `src/pwa/register.ts` : désinscrit le service worker, vide les caches, recharge ; refusé hors connexion ; la progression IndexedDB est conservée). QCM : deux questions, `country` (mot affiché → réponses = pays) et `word` (pays affiché → réponses = mots).
 
-Pièges : Preact 11 n'ajoute plus « px » aux nombres dans `style` (écrire `"16px"`). Le mode Écrire est vide tant que `reads` (« se lit ») n'est pas rédigé.
+Pièges : Preact 11 n'ajoute plus « px » aux nombres dans `style` (écrire `"16px"`). Un pays sans `term` est ignoré dans les jeux ; le mode Écrire exige `reads`.
 
 ## Règles produit
 

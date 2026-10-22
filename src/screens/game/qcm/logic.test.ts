@@ -7,7 +7,7 @@ const choices = [
   { country: 'PL' as const, label: 'Polonais' },
 ];
 const entry = (over: Partial<WordEntry>): WordEntry => ({
-  country: 'GR', lang: 'el', term: 'Kaliméra', reads: 'ka-li-mé-ra', accept: [], status: 'auto', ...over,
+  country: 'GR', lang: 'el', term: 'Kaliméra', reads: 'ka-li-mé-ra', accept: [], ...over,
 });
 
 describe('qcm logic', () => {

@@ -76,10 +76,6 @@ export function About() {
 
       <section class="hx-card" aria-labelledby="attr">
         <h2 id="attr">Sources et licences</h2>
-        <p>
-          Les mots viennent du <a href="https://en.wiktionary.org/" rel="noopener noreferrer">Wiktionnaire anglais</a>, texte disponible sous licence{' '}
-          <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.fr" rel="noopener noreferrer">CC BY-SA 4.0</a>.
-        </p>
         <p style={{ marginBottom: 0 }}>
           Les fonds de carte viennent de <a href="https://www.naturalearthdata.com/" rel="noopener noreferrer">Natural Earth</a>, domaine public.
         </p>

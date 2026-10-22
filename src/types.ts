@@ -18,8 +18,6 @@ export interface WordEntry {
   reads: string | null;
   /** Graphies alternatives acceptées en mode Écrire. */
   accept: string[];
-  status: 'auto' | 'reviewed' | 'missing';
-  source?: string;
 }
 
 export interface WordFile {

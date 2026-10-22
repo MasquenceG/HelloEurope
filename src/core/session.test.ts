@@ -85,9 +85,9 @@ describe('generateSession', () => {
     expect(q.tiles?.length).toBeGreaterThanOrEqual(2);
   });
 
-  it('entrées réelles sans « se lit » : session Écrire vide mais explicite', () => {
+  it('entrées sans « se lit » : session Écrire vide mais explicite', () => {
     const s = generateSession({
-      word: getWord('bonjour')!, mode: 'write', selected: ALL, progress: [], now: NOW,
+      word: makeWord(() => null), mode: 'write', selected: ALL, progress: [], now: NOW,
     });
     expect(s.questions).toEqual([]);
     expect(s.skipped.length).toBeGreaterThan(0);

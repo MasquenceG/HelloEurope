@@ -23,7 +23,9 @@ Pièges : Preact 11 n'ajoute plus « px » aux nombres dans `style` (écrire `"1
 
 ## Conventions
 
-- Une seule branche longue : `main` (production). Elle est déployée sur Azure Static Web Apps par GitHub Actions quand les sources changent (`src/`, `data/words/`, `public/`, `index.html`, config de build). Pas de branche `develop`.
+- Une seule branche longue : `main` (production). Elle est déployée sur GitHub Pages (https://masquenceg.github.io/hello-europe/) par GitHub Actions quand les sources changent (`src/`, `data/words/`, `public/`, `index.html`, config de build). Pas de branche `develop`. Dépôt public.
+- Base de publication `/hello-europe/` (variable `BASE_PATH` du workflow) : ne jamais écrire de chemin absolu `/…` vers un fichier de `public/`, utiliser `import.meta.env.BASE_URL`. Le routage reste en hash (`#/pays`), compatible Pages sans réécriture.
+- À chaque changement : mettre à jour `README.md`, `ROADMAP.md`, `CHANGELOG.md` et ce fichier si besoin.
 - Toujours partir de `main` à jour (`git fetch` puis branche issue de `origin/main`). Ne jamais committer directement sur `main`.
 - Une branche = un seul commit : regrouper (squash) les commits avant de livrer.
 - Livraison : fusion directe en git dans `main` (squash merge, sans PR), puis `git push origin main`. Pas de PR sauf demande explicite.

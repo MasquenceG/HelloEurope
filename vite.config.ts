@@ -2,7 +2,11 @@ import { defineConfig } from 'vitest/config';
 import preact from '@preact/preset-vite';
 import { VitePWA } from 'vite-plugin-pwa';
 
+// Chemin de publication : « / » en local, « /hello-europe/ » sur GitHub Pages (BASE_PATH posé par le workflow).
+const base = process.env.BASE_PATH ?? '/';
+
 export default defineConfig({
+  base,
   plugins: [
     preact(),
     VitePWA({
@@ -17,9 +21,9 @@ export default defineConfig({
         description: 'Apprends quelques mots de politesse dans les langues européennes, hors connexion.',
         lang: 'fr',
         dir: 'ltr',
-        start_url: '/',
-        scope: '/',
-        id: '/',
+        start_url: base,
+        scope: base,
+        id: base,
         display: 'standalone',
         orientation: 'portrait',
         theme_color: '#0A0F1F',

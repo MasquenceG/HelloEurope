@@ -13,7 +13,7 @@ Maquettes : direction **F** (carte plein écran + tiroir de jeu), avec 4 modes :
 | Carte | SVG simplifié (Natural Earth, domaine public) via mapshaper, micro-États (LU, MT, LI) en pastilles |
 | Voix | Web Speech API en priorité, repli sur des clips audio pré-générés et embarqués (voir risque audio) |
 | Révision | Boîtes de Leitner (5 niveaux) par couple (mot, langue) et par mode |
-| Hébergement | Azure via GitHub Actions (site statique), à décider plus tard |
+| Hébergement | GitHub Pages via GitHub Actions (site statique, dépôt public) |
 | Tests | Vitest (logique), Playwright (parcours + test hors-ligne) |
 
 ## Modèle de données
@@ -61,7 +61,7 @@ Chaque phase se termine par un état déployable (build statique).
 - Suisse : romanche. Luxembourg : luxembourgeois. Finlande : finnois. Norvège : norvégien bokmål.
 - « Trouve le pays » n'a donc plus de langue ambiguë : une réponse correcte par mot.
 - La France est incluse ; son mot (« Bonjour ») sert de repère.
-- Hébergement : Azure via GitHub Actions, à voir plus tard (site statique, rien à décider avant la fin de l'app).
+- Hébergement : GitHub Pages via GitHub Actions (d'abord Azure Static Web Apps, abandonné en décembre 2026 avec l'abonnement Azure désactivé).
 
 ## Questions ouvertes
 

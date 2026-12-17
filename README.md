@@ -25,9 +25,11 @@ Périmètre : langues de l'espace Schengen. Modes de jeu : Apprendre, QCM (mot �
 - [ ] Audio hors-ligne (enregistrements ou synthèse vocale du navigateur ?)
 - [x] Service worker + manifest PWA
 - [ ] Tester sur de vrais téléphones (Android hors-ligne, iOS) : voix, installation
-- [x] Hébergement Azure Static Web Apps via GitHub Actions (déploiement depuis `main`)
+- [x] Hébergement GitHub Pages via GitHub Actions (déploiement depuis `main`) : https://masquenceg.github.io/hello-europe/
 
 ## Branches et déploiement
 
 - `main` : production, seule branche longue. On n'y committe jamais directement : on travaille sur une branche issue de `main`, réduite à un seul commit (squash), puis fusionnée dans `main` en local (sans PR).
-- Un push sur `main` qui modifie les sources de l'app (`src/`, `data/words/`, `public/`, `index.html`, `package*.json`, `vite.config.ts`, `tsconfig.json`) déclenche `.github/workflows/deploy.yml` (typecheck, tests, build, déploiement Azure Static Web Apps). Docs, outils et tests e2e ne déploient pas.
+- Un push sur `main` qui modifie les sources de l'app (`src/`, `data/words/`, `public/`, `index.html`, `package*.json`, `vite.config.ts`, `tsconfig.json`) déclenche `.github/workflows/deploy.yml` (typecheck, tests, build, déploiement GitHub Pages). Docs, outils et tests e2e ne déploient pas.
+- Le site est servi sous `/hello-europe/` : le workflow construit avec `BASE_PATH=/hello-europe/` (lu par `vite.config.ts`). En local, la base reste `/`. Tout chemin vers un fichier de `public/` passe par `import.meta.env.BASE_URL`, jamais par un `/` absolu.
+- Suivi : [`ROADMAP.md`](ROADMAP.md), [`CHANGELOG.md`](CHANGELOG.md).

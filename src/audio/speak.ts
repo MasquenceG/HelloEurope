@@ -17,7 +17,7 @@ const CLIP_MAX_MS = 15000;
 
 /** Chemin d'un clip embarqué (extension comprise). */
 export function clipUrl(wordId: WordId, country: string, ext: 'mp3' | 'ogg' = 'mp3'): string {
-  return `/audio/${wordId}/${country}.${ext}`;
+  return `${import.meta.env.BASE_URL}audio/${wordId}/${country}.${ext}`;
 }
 
 const clipCache = new Map<string, string | null>();

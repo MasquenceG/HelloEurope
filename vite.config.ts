@@ -2,7 +2,7 @@ import { defineConfig } from 'vitest/config';
 import preact from '@preact/preset-vite';
 import { VitePWA } from 'vite-plugin-pwa';
 
-// Chemin de publication : « / » en local, « /hello-europe/ » sur GitHub Pages (BASE_PATH posé par le workflow).
+// Chemin de publication : « / » en local, « /HelloEurope/ » sur GitHub Pages (BASE_PATH posé par le workflow).
 // `process` déclaré ici : le tsconfig n'embarque pas les types Node (seulement vite/client).
 declare const process: { env: Record<string, string | undefined> };
 const base = process.env.BASE_PATH ?? '/';

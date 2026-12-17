@@ -1,4 +1,5 @@
 import 'fake-indexeddb/auto';
+import { openDB } from 'idb';
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 import { DEFAULT_SETTINGS, openStore, type Store } from './store';
 import { newProgress, nextProgress } from './leitner';
@@ -51,7 +52,32 @@ describe('store', () => {
   it('refuse un import invalide sans toucher aux données', async () => {
     await store.saveProgress(newProgress('merci', 'IT', 'learn'));
     await expect(store.importProgress('pas du json')).rejects.toThrow();
-    await expect(store.importProgress('{"app":"hello-europe","version":1,"progress":[{"x":1}]}')).rejects.toThrow();
+    await expect(store.importProgress('{"app":"HelloEurope","version":1,"progress":[{"x":1}]}')).rejects.toThrow();
     expect((await store.listProgress()).length).toBe(1);
+  });
+
+  it('accepte une sauvegarde de l’ancien identifiant « hello-europe »', async () => {
+    const legacy = JSON.stringify({ app: 'hello-europe', version: 1, progress: [newProgress('merci', 'IT', 'learn')] });
+    expect(await store.importProgress(legacy)).toBe(1);
+  });
+
+  it('migre l’ancienne base « hello-europe » vers « HelloEurope » puis la supprime', async () => {
+    const old = await openDB('hello-europe', 1, {
+      upgrade(d) {
+        d.createObjectStore('progress');
+        d.createObjectStore('settings');
+      },
+    });
+    const p = newProgress('merci', 'IT', 'learn');
+    await old.put('progress', p, 'merci|IT|learn');
+    await old.put('settings', 'hard', 'writeDifficulty');
+    old.close();
+
+    const s = await openStore();
+    expect(await s.getProgress('merci', 'IT', 'learn')).toEqual(p);
+    expect((await s.getSettings()).writeDifficulty).toBe('hard');
+    s.close();
+    const dbs = await indexedDB.databases();
+    expect(dbs.map((d) => d.name)).not.toContain('hello-europe');
   });
 });

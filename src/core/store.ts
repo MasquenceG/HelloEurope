@@ -1,4 +1,4 @@
-import { openDB, type DBSchema, type IDBPDatabase } from 'idb';
+import { deleteDB, openDB, type DBSchema, type IDBPDatabase } from 'idb';
 import type { CountryCode, Mode, Progress, WordId } from '../types';
 import { COUNTRIES } from '../data/countries';
 
@@ -24,8 +24,12 @@ interface Schema extends DBSchema {
 
 export const EXPORT_VERSION = 1;
 
+export const APP_ID = 'HelloEurope';
+/** Ancien identifiant (base IndexedDB et sauvegardes), avant le renommage. */
+const LEGACY_APP_ID = 'hello-europe';
+
 export interface ProgressExport {
-  app: 'hello-europe';
+  app: typeof APP_ID;
   version: number;
   exportedAt: string;
   progress: Progress[];
@@ -61,13 +65,35 @@ export interface Store {
   close(): void;
 }
 
-export async function openStore(dbName = 'hello-europe'): Promise<Store> {
+/** Recopie la progression de l'ancienne base « hello-europe » puis la supprime. */
+async function migrateLegacy(db: IDBPDatabase<Schema>): Promise<void> {
+  const old = await openDB(LEGACY_APP_ID);
+  try {
+    const stores = ['progress', 'settings'] as const;
+    for (const name of stores) {
+      if (!old.objectStoreNames.contains(name)) continue;
+      const keys = await old.getAllKeys(name);
+      const values = await old.getAll(name);
+      const tx = db.transaction(name, 'readwrite');
+      keys.forEach((k, i) => void tx.store.put(values[i], k as string));
+      await tx.done;
+    }
+  } finally {
+    old.close();
+  }
+  await deleteDB(LEGACY_APP_ID);
+}
+
+export async function openStore(dbName = APP_ID): Promise<Store> {
+  let created = false;
   const db: IDBPDatabase<Schema> = await openDB<Schema>(dbName, 1, {
     upgrade(d) {
+      created = true;
       d.createObjectStore('progress');
       d.createObjectStore('settings');
     },
   });
+  if (created && dbName === APP_ID) await migrateLegacy(db);
 
   const listProgress: Store['listProgress'] = async (filter = {}) => {
     const all = await db.getAll('progress');
@@ -104,7 +130,7 @@ export async function openStore(dbName = 'hello-europe'): Promise<Store> {
     },
     async exportProgress() {
       const data: ProgressExport = {
-        app: 'hello-europe',
+        app: APP_ID,
         version: EXPORT_VERSION,
         exportedAt: new Date().toISOString(),
         progress: await listProgress(),
@@ -119,7 +145,7 @@ export async function openStore(dbName = 'hello-europe'): Promise<Store> {
         throw new Error('Fichier invalide : JSON illisible');
       }
       const d = data as Partial<ProgressExport> | null;
-      if (!d || d.app !== 'hello-europe' || !Array.isArray(d.progress)) {
+      if (!d || (d.app as string) !== APP_ID && (d.app as string) !== LEGACY_APP_ID || !Array.isArray(d.progress)) {
         throw new Error('Fichier invalide : ce n’est pas une sauvegarde Hello Europe');
       }
       if (typeof d.version !== 'number' || d.version > EXPORT_VERSION) {

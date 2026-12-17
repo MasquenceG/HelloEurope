@@ -6,7 +6,8 @@ Plan détaillé : [`docs/PLAN.md`](docs/PLAN.md). Tâches de contenu : TODO du [
 
 - [x] Application jouable : accueil, 4 modes (Apprendre, QCM, Écrire, Trouve le pays), pays à réviser, À propos.
 - [x] PWA hors connexion (service worker, manifest, bouton « Forcer la mise à jour »).
-- [x] Hébergement GitHub Pages depuis `main` (https://masquenceg.github.io/hello-europe/).
+- [x] Hébergement GitHub Pages depuis `main` (https://masquenceg.github.io/HelloEurope/).
+- [x] Renommage technique `hello-europe` → `HelloEurope` (code, docs, base IndexedDB migrée).
 
 ## À faire
 
